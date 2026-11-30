@@ -1,6 +1,6 @@
 {
- "matured": 802,
- "open": 658,
+ "matured": 812,
+ "open": 648,
  "rows": [
   {
    "strategy": "congress",
@@ -46,21 +46,21 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "avoid",
-   "n": 15,
-   "hit_rate": 0.6,
-   "mean_excess": 0.03583,
-   "median_excess": 0.00825,
-   "t_stat": 1.67
+   "n": 18,
+   "hit_rate": 0.611,
+   "mean_excess": 0.03594,
+   "median_excess": 0.0109,
+   "t_stat": 1.97
   },
   {
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 23,
-   "hit_rate": 0.435,
-   "mean_excess": -0.00401,
+   "n": 25,
+   "hit_rate": 0.44,
+   "mean_excess": -0.00553,
    "median_excess": -0.00639,
-   "t_stat": -0.23
+   "t_stat": -0.34
   },
   {
    "strategy": "insiders",
@@ -106,11 +106,11 @@
    "strategy": "momentum",
    "horizon": 20,
    "side": "avoid",
-   "n": 14,
-   "hit_rate": 0.929,
-   "mean_excess": 0.12975,
-   "median_excess": 0.16381,
-   "t_stat": 4.8
+   "n": 15,
+   "hit_rate": 0.933,
+   "mean_excess": 0.1377,
+   "median_excess": 0.17489,
+   "t_stat": 5.22
   },
   {
    "strategy": "momentum",
@@ -156,11 +156,11 @@
    "strategy": "random",
    "horizon": 20,
    "side": "long",
-   "n": 30,
-   "hit_rate": 0.267,
-   "mean_excess": -0.02809,
-   "median_excess": -0.04571,
-   "t_stat": -1.82
+   "n": 34,
+   "hit_rate": 0.324,
+   "mean_excess": -0.01971,
+   "median_excess": -0.04041,
+   "t_stat": -1.37
   },
   {
    "strategy": "trump",
@@ -186,15 +186,15 @@
  "calibration": [
   {
    "bucket": "(0.55, 0.6]",
-   "n": 32,
-   "predicted": 0.575,
-   "observed": 0.5
+   "n": 35,
+   "predicted": 0.574,
+   "observed": 0.514
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 5,
-   "predicted": 0.631,
-   "observed": 0.6
+   "n": 7,
+   "predicted": 0.63,
+   "observed": 0.571
   },
   {
    "bucket": "(0.65, 0.7]",
@@ -203,6 +203,6 @@
    "observed": 0.0
   }
  ],
- "brier": 0.2559,
+ "brier": 0.2557,
  "enough_data": false
 }
