@@ -8840,6 +8840,13 @@
 "trades": 6,
 "year": "2026"
 },
+"20036857": {
+"filed": "2026-11-27",
+"member": "Suzan K. DelBene",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
 "20036864": {
 "filed": "2026-11-18",
 "member": "Terri A. Sewell",
@@ -8873,6 +8880,13 @@
 "member": "Robert For Onder",
 "status": "parsed",
 "trades": 11,
+"year": "2026"
+},
+"20037919": {
+"filed": "2026-11-29",
+"member": "David J. Taylor",
+"status": "parsed",
+"trades": 3,
 "year": "2026"
 },
 "8220118": {
