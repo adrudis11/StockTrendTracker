@@ -1,6 +1,6 @@
 {
- "matured": 1066,
- "open": 394,
+ "matured": 1132,
+ "open": 395,
  "rows": [
   {
    "strategy": "congress",
@@ -16,11 +16,11 @@
    "strategy": "congress",
    "horizon": 20,
    "side": "long",
-   "n": 70,
-   "hit_rate": 0.614,
-   "mean_excess": 0.03767,
-   "median_excess": 0.04036,
-   "t_stat": 1.68
+   "n": 80,
+   "hit_rate": 0.65,
+   "mean_excess": 0.03788,
+   "median_excess": 0.03793,
+   "t_stat": 1.92
   },
   {
    "strategy": "geo",
@@ -46,21 +46,21 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "avoid",
-   "n": 35,
-   "hit_rate": 0.571,
-   "mean_excess": 0.02277,
-   "median_excess": 0.00891,
-   "t_stat": 2.18
+   "n": 40,
+   "hit_rate": 0.55,
+   "mean_excess": 0.02162,
+   "median_excess": 0.00857,
+   "t_stat": 2.28
   },
   {
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 63,
-   "hit_rate": 0.619,
-   "mean_excess": 0.01411,
-   "median_excess": 0.00851,
-   "t_stat": 1.85
+   "n": 73,
+   "hit_rate": 0.63,
+   "mean_excess": 0.01789,
+   "median_excess": 0.00923,
+   "t_stat": 2.53
   },
   {
    "strategy": "insiders",
@@ -76,11 +76,11 @@
    "strategy": "insiders",
    "horizon": 20,
    "side": "long",
-   "n": 70,
-   "hit_rate": 0.614,
-   "mean_excess": 0.01571,
-   "median_excess": 0.03087,
-   "t_stat": 1.22
+   "n": 80,
+   "hit_rate": 0.625,
+   "mean_excess": 0.01491,
+   "median_excess": 0.02872,
+   "t_stat": 1.31
   },
   {
    "strategy": "momentum",
@@ -106,21 +106,21 @@
    "strategy": "momentum",
    "horizon": 20,
    "side": "avoid",
-   "n": 35,
-   "hit_rate": 0.629,
-   "mean_excess": 0.03264,
-   "median_excess": 0.05203,
-   "t_stat": 1.04
+   "n": 40,
+   "hit_rate": 0.575,
+   "mean_excess": 0.02516,
+   "median_excess": 0.02654,
+   "t_stat": 0.9
   },
   {
    "strategy": "momentum",
    "horizon": 20,
    "side": "long",
-   "n": 70,
-   "hit_rate": 0.629,
-   "mean_excess": 0.0255,
-   "median_excess": 0.01517,
-   "t_stat": 3.51
+   "n": 80,
+   "hit_rate": 0.625,
+   "mean_excess": 0.02433,
+   "median_excess": 0.01904,
+   "t_stat": 3.57
   },
   {
    "strategy": "random",
@@ -146,21 +146,21 @@
    "strategy": "random",
    "horizon": 20,
    "side": "avoid",
-   "n": 35,
-   "hit_rate": 0.429,
-   "mean_excess": -0.02597,
-   "median_excess": -0.00748,
-   "t_stat": -2.27
+   "n": 40,
+   "hit_rate": 0.4,
+   "mean_excess": -0.02692,
+   "median_excess": -0.01289,
+   "t_stat": -2.51
   },
   {
    "strategy": "random",
    "horizon": 20,
    "side": "long",
-   "n": 70,
-   "hit_rate": 0.471,
-   "mean_excess": -0.01481,
-   "median_excess": -0.01658,
-   "t_stat": -1.68
+   "n": 81,
+   "hit_rate": 0.519,
+   "mean_excess": -0.00836,
+   "median_excess": 0.0007,
+   "t_stat": -1.05
   },
   {
    "strategy": "trump",
@@ -206,23 +206,23 @@
  "calibration": [
   {
    "bucket": "(0.55, 0.6]",
-   "n": 60,
+   "n": 62,
    "predicted": 0.579,
-   "observed": 0.583
+   "observed": 0.597
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 30,
-   "predicted": 0.624,
-   "observed": 0.667
+   "n": 42,
+   "predicted": 0.621,
+   "observed": 0.619
   },
   {
    "bucket": "(0.65, 0.7]",
-   "n": 8,
-   "predicted": 0.672,
-   "observed": 0.5
+   "n": 9,
+   "predicted": 0.671,
+   "observed": 0.556
   }
  ],
- "brier": 0.2397,
- "enough_data": false
+ "brier": 0.2404,
+ "enough_data": true
 }

@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-05",
+  "market_view": "US equities were flat on the week (S&P 500 -0.0%), but Friday was weak: the Nasdaq-100 fell 2.6% and semis 6% as Jensen Huang's Senate grilling exposed a Republican rift with Trump over Nvidia. Europe outperformed (STOXX 600 +3.1%), led by defence (WDEF +8.6%). Russia pressed NATO's eastern flank, Estonia shut its border and Polymarket odds of Russian military action against an EU country by year-end jumped 10 points to 36%. In the Gulf, mines and attacks around Hormuz continued and near-term US-Iran ceasefire odds fell sharply, yet Brent slid another 4% to $91.6, so the money still sees a contained, well-supplied oil market. A December Fed hike is fully priced (97%), while January (54%, -7) and March (52%, -9) hike odds eased; the 10-year is at 5.02%.",
+  "events": [
+    {
+      "id": "2026-12-05-01",
+      "title": "Huang faces Senate and House grilling on China chip smuggling; Trump backs him and urges Congress to wrap up hearings",
+      "category": "technology",
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "summary": "Nvidia CEO Jensen Huang testified before House and Senate committees on chip smuggling to China, an alleged spy and his reinstatement, and Republican senators joined Democrats in pressing him. Nvidia expanded its export-control and national-security compliance programs. Trump said he 'saw nothing criminal' in the testimony, wants Congress to end the hearings and claimed his actions on Nvidia stopped a market collapse. Semis fell 6% on Friday.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "weeks",
+      "sources": [
+        "S021",
+        "S026",
+        "S052",
+        "S087",
+        "S092",
+        "S098",
+        "S113",
+        "S124",
+        "S125",
+        "S132",
+        "S133",
+        "S137",
+        "S169",
+        "S207",
+        "S025",
+        "S182",
+        "S084",
+        "S086",
+        "S002",
+        "S041"
+      ],
+      "impacts": [
+        {
+          "target": "theme:chip_export_controls",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Bipartisan scrutiny in the Senate plus Nvidia's own tighter compliance program -> stricter licensing and diversion enforcement for China and transit hubs whatever the White House says -> pressure on Nvidia and chip-tool makers. Semis already fell 6% on Friday, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-02",
+      "title": "TSMC pledges another $100bn for US chipmaking as Trump attends Arizona groundbreaking",
+      "category": "industrial_policy",
+      "regions": [
+        "US",
+        "TW"
+      ],
+      "summary": "TSMC will invest an additional $100 billion in the US. Trump visited its Phoenix plant and joined the groundbreaking for its expanded Arizona chip campus.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.35,
+      "duration": "months",
+      "sources": [
+        "S101",
+        "S102",
+        "S126"
+      ],
+      "impacts": [
+        {
+          "target": "theme:semis_industrial_policy",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A large new US fab commitment backed by the White House -> multi-year demand for US-sited chipmaking and equipment -> reshoring beneficiaries and tool makers gain. The plan was flagged a week ago, so part is known.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:ASML.AS",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Additional leading-edge fabs in Arizona -> more lithography tool orders, much of them EUV -> ASML, the sole EUV supplier, gains. This is a second-order effect; tool demand hits orders with a lag.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-03",
+      "title": "Hormuz attacks continue and Houthi-Saudi war widens, but oil keeps falling",
+      "category": "conflict",
+      "regions": [
+        "IR",
+        "US",
+        "SA",
+        "YE",
+        "PK"
+      ],
+      "summary": "Several more tankers hit mines near Hormuz, an LNG tanker was hit by a projectile, the US destroyed an Iranian mine-laying drone boat and a US F-16 crashed near the strait. Iran's navy chief says Hormuz will stay closed. Pakistan sent troops to Saudi Arabia as Houthi missiles targeted Riyadh. Polymarket odds that the US-Iran ceasefire holds through 7 December fell 27 points to 44%, yet Brent fell 4% on the week as oil slips past the blockade.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "weeks",
+      "sources": [
+        "S003",
+        "S006",
+        "S010",
+        "S011",
+        "S022",
+        "S044",
+        "S053",
+        "S173",
+        "S200",
+        "S001",
+        "S079",
+        "S085",
+        "S181",
+        "S111",
+        "S015",
+        "S018",
+        "S017",
+        "S037",
+        "S216",
+        "S071"
+      ],
+      "impacts": [
+        {
+          "target": "theme:shipping_disruption",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Mines and projectiles keep hitting ships, Iran vows to keep Hormuz shut (blockade-end odds by year-end 8%), and the Houthi-Saudi war threatens the Red Sea bypass -> war-risk insurance and freight rates stay high -> shippers beat transport users. BOAT is only +2.8% in 20 days.",
+          "against_coverage": false
+        },
+        {
+          "target": "theme:oil_supply_shock",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "Headlines stress attacks, but Brent fell another 4% as crude flows past the blockade and supply stays ample -> the war premium keeps eroding -> producers lag airlines. Brent is already -6.8% in 20 days and the drop in ceasefire odds is an upside risk, so confidence is low.",
+          "against_coverage": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-04",
+      "title": "Russia pressures NATO's eastern flank: Estonia shuts border, Poland seeks missile shootdowns, Rubio says Moscow not serious about peace",
+      "category": "defense",
+      "regions": [
+        "RU",
+        "UA",
+        "EE",
+        "PL",
+        "DE",
+        "CH",
+        "DK",
+        "FR",
+        "US",
+        "EU"
+      ],
+      "summary": "Estonia shut its Russian border crossings for at least six months, citing sabotage. Poland urged NATO to shoot down Russian missiles over Ukraine without consensus and warned NATO lacks air defence. Rubio told NATO Russia is not serious about peace, Lavrov threatened Europe with a 'short war' and Russian strikes damaged Germany's Kyiv embassy. Switzerland eased arms export rules and Denmark will sign a nuclear deterrence plan with France. Polymarket odds of Russian military action against an EU country by year-end rose 10 points to 36%.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.5,
+      "duration": "months",
+      "sources": [
+        "S007",
+        "S019",
+        "S038",
+        "S220",
+        "S012",
+        "S050",
+        "S070",
+        "S105",
+        "S108",
+        "S047",
+        "S008",
+        "S024",
+        "S034",
+        "S184",
+        "S103",
+        "S118",
+        "S080",
+        "S112",
+        "S223",
+        "S224",
+        "S171",
+        "S164",
+        "S142",
+        "S139",
+        "S134",
+        "S151",
+        "S202",
+        "S093",
+        "S135"
+      ],
+      "impacts": [
+        {
+          "target": "theme:defense_europe",
+          "direction": 1,
+          "magnitude": 0.2,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Border closures, missile spillover, a US statement that Russia is not serious about peace and a 10-point jump in Polymarket odds of an attack on an EU state -> more urgency on air defence and eastern-flank procurement -> European defence gains. WDEF is already +8.6% this week, so the size is trimmed.",
+          "against_coverage": false
+        },
+        {
+          "target": "theme:russia_ukraine_escalation",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Russia rejects talks while hybrid attacks on NATO members escalate -> higher risk premium on frontline assets -> Polish equities and European chemicals and banks lag defence. EPOL is already -4.5% in 20 days.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:RTX",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Poland's warning that NATO lacks air defence, plus its push to intercept Russian missiles -> more Patriot and interceptor orders -> Raytheon gains. This is a second-order effect the European rally misses.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-05",
+      "title": "Spain's PP wins general election and is set to govern with Vox; Sánchez quits as Socialist leader",
+      "category": "election",
+      "regions": [
+        "ES"
+      ],
+      "summary": "Alberto Núñez Feijóo's People's Party won Spain's general election and can command a majority with Vox. Pedro Sánchez conceded and resigned as Socialist Party leader, and Feijóo pledged continued support for Ukraine.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S004",
+        "S030",
+        "S033",
+        "S075",
+        "S159",
+        "S061",
+        "S123",
+        "S160",
+        "S165"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:CABK.MC",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A PP-led majority has opposed the Sánchez-era banking levy -> better odds it is eased or dropped -> higher earnings for domestic Spanish banks such as CaixaBank. The IBEX rose only 0.4% on the week, so the result is not fully priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-06",
+      "title": "Trump says Turkey agreed to remove Russian S-400s and could buy F-35s",
+      "category": "diplomacy",
+      "regions": [
+        "US",
+        "TR",
+        "RU"
+      ],
+      "summary": "Trump said Turkey has agreed to get rid of its Russian S-400 air-defence systems so it can buy F-35 fighter jets.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S031",
+        "S121",
+        "S176"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:TUR",
+          "direction": 1,
+          "magnitude": 0.2,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Removing the S-400s resolves the dispute behind US CAATSA sanctions on Turkey's defence industry -> better US-Turkey relations and a lower sanctions risk premium -> Turkish equities gain. The claim comes from Trump without Ankara's detailed confirmation, so confidence is moderate.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:LMT",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Turkey's return to the F-35 program -> a potential order of dozens of jets -> extra backlog for Lockheed Martin. Delivery is years away, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-07",
+      "title": "US issues rare advisory on risks of doing business in China; China adds export controls on advanced robots",
+      "category": "trade",
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "summary": "The US government issued an advisory warning that China has become riskier for American businesses, and Beijing pushed back. China imposed export controls on advanced walking robots. This follows last week's US plan for overcapacity tariffs on China and other partners.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.35,
+      "duration": "months",
+      "sources": [
+        "S039",
+        "S055",
+        "S188",
+        "S014",
+        "S245"
+      ],
+      "impacts": [
+        {
+          "target": "theme:us_china_trade_escalation",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "An official de-risking signal on top of the subsidy tariffs, plus new Chinese export controls -> pressure on US firms' China operations and supply chains -> China ETFs, Apple and Nike lag US steelmakers. FXI is already -11% in 20 days, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-08",
+      "title": "US LNG build-out accelerates: Cheniere approves Sabine Pass expansion, DOE lifts Corpus Christi exports, Baker Hughes wins LNG Canada order",
+      "category": "energy",
+      "regions": [
+        "US",
+        "CA",
+        "AR"
+      ],
+      "summary": "Cheniere took a final investment decision on the first phase of its Sabine Pass expansion, and the DOE approved a 15% increase in Corpus Christi LNG exports. Golden Pass Train 2 is likely to miss its year-end start. Baker Hughes won a major equipment order for a Shell-led LNG project in Canada, and Argentina's YPF approved a $50bn LNG project with Eni and XRG.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.3,
+      "duration": "years",
+      "sources": [
+        "S009",
+        "S078",
+        "S206",
+        "S163",
+        "S205",
+        "S016",
+        "S178"
+      ],
+      "impacts": [
+        {
+          "target": "theme:us_fossil_energy_policy",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Federal export approvals and a large new FID -> more feed-gas demand and pipeline throughput -> US gas producers and midstream gain. Henry Hub is already +21.6% in 20 days, so the size is small.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:BKR",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A wave of LNG FIDs in the US, Canada and Argentina, including a 'major' Baker Hughes order -> a larger backlog of liquefaction turbines and compressors -> Baker Hughes gains, independent of the crude price.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-09",
+      "title": "Italian antitrust clears Intesa's pursuit of Monte dei Paschi with conditions",
+      "category": "regulation",
+      "regions": [
+        "IT"
+      ],
+      "summary": "Italy's antitrust authority approved Intesa Sanpaolo's deal for Monte dei Paschi, imposing a trustee and a different branch mix, according to reports.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S156",
+        "S242"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BMPS.MI",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Antitrust clearance removes a key hurdle -> higher odds the deal completes -> the takeover premium for Monte dei Paschi, the target, is better supported.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-10",
+      "title": "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
+      "category": "supply_disruption",
+      "regions": [
+        "PA",
+        "US"
+      ],
+      "summary": "The Panama Canal Authority will cut the maximum Neopanamax draught to 49 feet from 27 December after a record-dry November, limiting how much large vessels can carry.",
+      "certainty": "confirmed",
+      "novelty": 0.9,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S214"
+      ],
+      "impacts": [
+        {
+          "target": "theme:shipping_disruption",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Draught limits at Panama while Hormuz and the Red Sea are already impaired -> less effective capacity and longer routings for containers, LNG and grain -> firmer freight rates -> shippers beat transport users.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-11",
+      "title": "European Commission accepts Meta's DSA commitments on content reporting and moderation",
+      "category": "regulation",
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "summary": "The European Commission accepted commitments from Meta to simplify how Instagram and Facebook users report illegal content and challenge moderation decisions under the Digital Services Act.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S229",
+        "S237"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:META",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Settling through commitments rather than a non-compliance decision -> removes the risk of a DSA fine of up to 6% of turnover -> modest relief for Meta.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-12",
+      "title": "Eisenkot strikes coalition deal with Bennett and Lapid; Trump says Israel should wait for stable government before new Iran strikes",
+      "category": "politics",
+      "regions": [
+        "IL",
+        "US",
+        "IR"
+      ],
+      "summary": "Gadi Eisenkot reached a coalition deal with Naftali Bennett and Yair Lapid, and Polymarket gives him an 89% chance of becoming prime minister. Trump said Israel should wait for a stable government before any new strikes on Iran and that he and Eisenkot are on the 'same wavelength'.",
+      "certainty": "reported",
+      "novelty": 0.6,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S109",
+        "S216",
+        "S221"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EIS",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "A stable coalition aligned with Washington, plus a pause on unilateral Iran strikes -> lower political and war risk premium -> Israeli equities gain. EIS is already +4.7% this week, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    }
+  ],
+  "trump_calls": [
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "stance": "positive",
+      "explicit": false,
+      "said_on": "2026-12-04",
+      "quote": "Says he 'saw nothing criminal' in Huang's testimony, does not want to lose him and wants Congress to wrap up the hearings; earlier said his actions on Nvidia 'stopped a market collapse'",
+      "sources": [
+        "S025",
+        "S182",
+        "S084"
+      ]
+    },
+    {
+      "ticker": "LMT",
+      "company": "Lockheed Martin",
+      "stance": "positive",
+      "explicit": false,
+      "said_on": "2026-12-01",
+      "quote": "Says Turkey has agreed to remove its Russian S-400s so it can buy F-35 jets",
+      "sources": [
+        "S031",
+        "S121",
+        "S176"
+      ]
+    }
+  ]
+}

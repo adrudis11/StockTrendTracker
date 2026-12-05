@@ -8875,6 +8875,13 @@
 "trades": 10,
 "year": "2026"
 },
+"20036879": {
+"filed": "2026-12-03",
+"member": "Sheri Biggs",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
 "20036883": {
 "filed": "2026-11-20",
 "member": "Jennifer McClellan",
@@ -8901,6 +8908,34 @@
 "member": "David J. Taylor",
 "status": "parsed",
 "trades": 3,
+"year": "2026"
+},
+"20037952": {
+"filed": "2026-12-03",
+"member": "Harriet Hageman",
+"status": "parsed",
+"trades": 10,
+"year": "2026"
+},
+"20037954": {
+"filed": "2026-12-03",
+"member": "Max Miller",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
+"20037956": {
+"filed": "2026-12-03",
+"member": "Thomas Suozzi",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
+"20037958": {
+"filed": "2026-12-03",
+"member": "Sam T. Liccardo",
+"status": "no_stock_trades",
+"trades": 0,
 "year": "2026"
 },
 "8220118": {
