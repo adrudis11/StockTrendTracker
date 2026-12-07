@@ -1,6 +1,6 @@
 {
- "matured": 1132,
- "open": 395,
+ "matured": 1148,
+ "open": 379,
  "rows": [
   {
    "strategy": "congress",
@@ -46,21 +46,21 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "avoid",
-   "n": 40,
-   "hit_rate": 0.55,
-   "mean_excess": 0.02162,
-   "median_excess": 0.00857,
-   "t_stat": 2.28
+   "n": 44,
+   "hit_rate": 0.523,
+   "mean_excess": 0.01962,
+   "median_excess": 0.0079,
+   "t_stat": 2.27
   },
   {
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 73,
-   "hit_rate": 0.63,
-   "mean_excess": 0.01789,
-   "median_excess": 0.00923,
-   "t_stat": 2.53
+   "n": 78,
+   "hit_rate": 0.654,
+   "mean_excess": 0.0234,
+   "median_excess": 0.01493,
+   "t_stat": 3.27
   },
   {
    "strategy": "insiders",
@@ -106,11 +106,11 @@
    "strategy": "momentum",
    "horizon": 20,
    "side": "avoid",
-   "n": 40,
-   "hit_rate": 0.575,
-   "mean_excess": 0.02516,
-   "median_excess": 0.02654,
-   "t_stat": 0.9
+   "n": 41,
+   "hit_rate": 0.585,
+   "mean_excess": 0.02656,
+   "median_excess": 0.03699,
+   "t_stat": 0.98
   },
   {
    "strategy": "momentum",
@@ -146,20 +146,20 @@
    "strategy": "random",
    "horizon": 20,
    "side": "avoid",
-   "n": 40,
-   "hit_rate": 0.4,
-   "mean_excess": -0.02692,
+   "n": 42,
+   "hit_rate": 0.381,
+   "mean_excess": -0.02968,
    "median_excess": -0.01289,
-   "t_stat": -2.51
+   "t_stat": -2.76
   },
   {
    "strategy": "random",
    "horizon": 20,
    "side": "long",
-   "n": 81,
-   "hit_rate": 0.519,
-   "mean_excess": -0.00836,
-   "median_excess": 0.0007,
+   "n": 85,
+   "hit_rate": 0.529,
+   "mean_excess": -0.00799,
+   "median_excess": 0.00247,
    "t_stat": -1.05
   },
   {
@@ -206,21 +206,21 @@
  "calibration": [
   {
    "bucket": "(0.55, 0.6]",
-   "n": 62,
-   "predicted": 0.579,
-   "observed": 0.597
+   "n": 65,
+   "predicted": 0.58,
+   "observed": 0.615
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 42,
-   "predicted": 0.621,
-   "observed": 0.619
+   "n": 47,
+   "predicted": 0.622,
+   "observed": 0.617
   },
   {
    "bucket": "(0.65, 0.7]",
-   "n": 9,
-   "predicted": 0.671,
-   "observed": 0.556
+   "n": 10,
+   "predicted": 0.669,
+   "observed": 0.5
   }
  ],
  "brier": 0.2404,
