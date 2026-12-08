@@ -7937,6 +7937,13 @@
 "trades": 0,
 "year": "2026"
 },
+"20035057": {
+"filed": "2026-12-04",
+"member": "Greg Steube",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
 "20035065": {
 "filed": "2026-07-24",
 "member": "Robert E. Latta",
@@ -8936,6 +8943,20 @@
 "member": "Sam T. Liccardo",
 "status": "no_stock_trades",
 "trades": 0,
+"year": "2026"
+},
+"20037960": {
+"filed": "2026-12-04",
+"member": "Lloyd Doggett",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
+"20037961": {
+"filed": "2026-12-04",
+"member": "Mike Kelly",
+"status": "parsed",
+"trades": 1,
 "year": "2026"
 },
 "8220118": {
