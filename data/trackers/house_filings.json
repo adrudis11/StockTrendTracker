@@ -8875,6 +8875,13 @@
 "trades": 1,
 "year": "2026"
 },
+"20036867": {
+"filed": "2026-12-10",
+"member": "Jake Auchincloss",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
 "20036875": {
 "filed": "2026-11-24",
 "member": "Kevin Hern",
@@ -8992,6 +8999,13 @@
 "member": "Carol Devine Miller",
 "status": "parsed",
 "trades": 3,
+"year": "2026"
+},
+"20038015": {
+"filed": "2026-12-10",
+"member": "David J. Taylor",
+"status": "parsed",
+"trades": 4,
 "year": "2026"
 },
 "8220118": {
@@ -10320,6 +10334,13 @@
 "9116430": {
 "filed": "2026-11-23",
 "member": "Diana Harshbarger",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116437": {
+"filed": "2026-12-10",
+"member": "Rohit Khanna",
 "status": "unreadable",
 "trades": 0,
 "year": "2026"

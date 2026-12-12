@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-12",
+  "market_view": "Risk assets slipped this week: the S&P 500 fell 3.1%, the Russell 2000 4.6% and the STOXX 600 1.4%. The Fed hiked again and signalled more in 2027, and January hike odds rose to 74% despite Trump's escalating attacks on the Fed, though the 10-year eased to 4.88%. Brent fell 7.5% to $84.8, its lowest since August, on peace hopes after the House voted to end the Iran war and Eisenkot unseated Netanyahu. Physically, Hormuz stays shut, tanker attacks continue and blockade-end odds are just 7%. Trump's claimed Putin 'holiday ceasefire' left durable-ceasefire odds at 2%, European defence kept rising (WDEF +3.7%), and Trump said the China trade truce will be extended.",
+  "events": [
+    {
+      "id": "2026-12-12-01",
+      "title": "Hormuz attacks continue and Iran claims permanent control of the strait, but oil drops to August lows on House war vote and Netanyahu exit",
+      "category": "conflict",
+      "regions": [
+        "IR",
+        "US",
+        "QA",
+        "SA",
+        "IL",
+        "YE"
+      ],
+      "summary": "More tankers hit mines or were attacked near Hormuz, including a Qatari LNG carrier and two tankers carrying Saudi oil. Iran declared the strait under its control 'forever' and announced a two-year transit ban on ships calling at Israeli ports, and the US added Iran sanctions. The House passed a resolution to end the Iran war, and Brent fell 6% on Friday to its lowest since August, while the IEA dimmed hopes for a 2027 supply rebound.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.5,
+      "duration": "weeks",
+      "sources": [
+        "S008",
+        "S038",
+        "S068",
+        "S088",
+        "S159",
+        "S182",
+        "S015",
+        "S118",
+        "S161",
+        "S180",
+        "S060",
+        "S020",
+        "S204",
+        "S208",
+        "S016",
+        "S030",
+        "S177",
+        "S042",
+        "S104",
+        "S074",
+        "S037",
+        "S134",
+        "S237",
+        "S203",
+        "S043",
+        "S049",
+        "S184",
+        "S050",
+        "S242",
+        "S163",
+        "S089"
+      ],
+      "impacts": [
+        {
+          "target": "theme:middle_east_escalation",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Coverage frames a peace rally, but the facts underneath are unchanged: Hormuz is still closed, attacks continue, blockade-end odds are 7% by year-end and 16% by January, and Iran airspace-closure odds jumped 60+ points. The House resolution faces a veto. Brent is -11.5% in 20 days and JETS +7.2% on Friday, so peace is priced -> risk of the premium rebuilding -> energy majors beat airlines.",
+          "against_coverage": true
+        },
+        {
+          "target": "theme:shipping_disruption",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Iran claims permanent control of Hormuz and adds a two-year transit ban on Israel-linked ships, while attacks hit LNG and crude carriers -> war-risk insurance and rerouting persist -> shippers beat transport users. BOAT is -2.5% on the week, so this is not priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-02",
+      "title": "Eisenkot wins Knesset vote and replaces Netanyahu as Israel's prime minister",
+      "category": "politics",
+      "regions": [
+        "IL",
+        "US"
+      ],
+      "summary": "Gadi Eisenkot won the Knesset vote to become prime minister, unseating Benjamin Netanyahu. Trump congratulated him and said 'it was time'.",
+      "certainty": "confirmed",
+      "novelty": 0.4,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S007",
+        "S102",
+        "S109",
+        "S095",
+        "S076",
+        "S149"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EIS",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A stable coalition aligned with Washington and the central bank's push to avert sanctions and cut debt -> lower political and sanctions risk premium -> Israeli equities gain. EIS fell 1.9% on the week, so the change of government is not priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-03",
+      "title": "Fed raises rates again and signals more hikes in 2027 as Trump demands a 'giant' cut",
+      "category": "central_bank",
+      "regions": [
+        "US"
+      ],
+      "summary": "The Federal Reserve raised its benchmark rate and signalled further rises are likely in 2027. Trump called the policy 'insane', demanded the lowest rates of any country, and an aide emailed Fed board members demanding cuts; Governor Waller said he deleted the email. Polymarket's odds of a January hike rose 8 points to 74%.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "weeks",
+      "sources": [
+        "S080",
+        "S166",
+        "S167",
+        "S039",
+        "S064",
+        "S005",
+        "S047",
+        "S119",
+        "S123",
+        "S075",
+        "S010",
+        "S036"
+      ],
+      "impacts": [
+        {
+          "target": "theme:us_rates_up",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Hawkish guidance and January hike odds of 74% (+8) -> short rates keep rising -> banks beat REITs and homebuilders. The 10-year fell 2.8% on the week as growth worries rose, so the money only partly agrees and confidence is low.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-04",
+      "title": "ECB and Bank of England expected to hike in December",
+      "category": "central_bank",
+      "regions": [
+        "EU",
+        "GB"
+      ],
+      "summary": "ECB Governing Council member Moulin said a December rate hike is 'probably necessary' as inflation persists. Polymarket gives an 86% chance of a 25bp Bank of England hike at its December meeting.",
+      "certainty": "scheduled",
+      "novelty": 0.4,
+      "severity": 0.3,
+      "duration": "weeks",
+      "sources": [
+        "S058",
+        "S227"
+      ],
+      "impacts": [
+        {
+          "target": "theme:eu_rates_up",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "A December ECB hike with hawks arguing for more -> higher euro-area yields -> European banks beat real estate and utilities. A hike is largely expected and EUR/USD fell on Friday, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-05",
+      "title": "Trump says US will extend trade truce with China ahead of Xi meeting",
+      "category": "trade",
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "summary": "Trump said the US will extend its trade truce with China, ahead of a planned Trump-Xi meeting. This follows recent US overcapacity tariff plans and a US business-risk advisory on China.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.4,
+      "duration": "months",
+      "sources": [
+        "S002",
+        "S136",
+        "S188",
+        "S114"
+      ],
+      "impacts": [
+        {
+          "target": "theme:us_china_trade_escalation",
+          "direction": -1,
+          "magnitude": 0.2,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "An extended truce and an upcoming summit -> lower near-term odds of new US-China tariffs -> China ETFs, Apple and Nike beat steelmakers. FXI is still -6% in 20 days, so relief is not fully priced; the export-control fight is a risk.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-06",
+      "title": "Vance backs tougher chip export controls as Megaspeed executive is charged and filings reveal a 2020 Nvidia-China arrangement; US curbs quantum gear exports",
+      "category": "technology",
+      "regions": [
+        "US",
+        "CN",
+        "SG",
+        "RU"
+      ],
+      "summary": "VP Vance said the Huang hearings show Congress should strengthen export controls, and GOP lawmakers pressed Commerce Secretary Lutnick on Nvidia exports. A Megaspeed-linked executive was charged with diverting billions of dollars of Nvidia chips to China, and Chinese filings revealed a 2020 Nvidia arrangement to bypass US controls. The US also expanded export controls on quantum computing gear, and reports say Russia acquired over €100m of Nvidia chips.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "months",
+      "sources": [
+        "S023",
+        "S028",
+        "S187",
+        "S175",
+        "S148",
+        "S052",
+        "S130",
+        "S154",
+        "S235"
+      ],
+      "impacts": [
+        {
+          "target": "theme:chip_export_controls",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "The administration's own VP now backs tighter rules, with criminal charges and new quantum curbs -> legislation and enforcement momentum on China chip sales -> pressure on Nvidia and tool makers. SMH is -15% in 20 days, so the size is trimmed.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:NVDA",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Evidence of a 2020 arrangement to bypass controls plus diversion charges -> legal and compliance exposure, and weaker White House cover once Vance backs tighter rules -> Nvidia lags.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-07",
+      "title": "CHIPS Act buyback limits expire for Micron",
+      "category": "industrial_policy",
+      "regions": [
+        "US"
+      ],
+      "summary": "Micron shares rose as limits on share buybacks attached to its CHIPS Act grants expired.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S128"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:MU",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Buyback restrictions lifted -> capital returns can resume -> support for Micron shares. Part of this was priced on the day.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-08",
+      "title": "EU designates AWS and Azure as gatekeepers under the Digital Markets Act",
+      "category": "regulation",
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "summary": "The EU designated Amazon Web Services and Microsoft Azure under the Digital Markets Act. Separately, Meta lost an EU top-court dispute over antitrust document demands and faces UK scrutiny over AI agents, and Apple is challenging a $2bn EU fine.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.3,
+      "duration": "years",
+      "sources": [
+        "S033",
+        "S045",
+        "S153",
+        "S017"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:AMZN",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "DMA gatekeeper status for AWS -> interoperability, switching and self-preferencing obligations in its most profitable unit, with fines of up to 10% of turnover -> mild pressure on Amazon.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:MSFT",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Azure designation -> limits on bundling and licensing practices in European cloud -> compliance costs and pricing constraints for Microsoft.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-09",
+      "title": "Missouri sues five fertilizer makers as a price-fixing cartel; USDA opens antitrust probes into Big Four meat packers",
+      "category": "regulation",
+      "regions": [
+        "US"
+      ],
+      "summary": "Missouri's attorney general sued five fertilizer manufacturers, calling them a cartel driving up farm and food costs. The USDA launched antitrust investigations into the Big Four meat packers.",
+      "certainty": "confirmed",
+      "novelty": 0.9,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S051",
+        "S059",
+        "S249",
+        "S066"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:CF",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "A state cartel suit against top fertilizer makers -> litigation risk and political pressure on nitrogen pricing -> CF, a leading US nitrogen producer, lags. Defendants are not all named in the coverage, so confidence is low.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:MOS",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Mosaic, a top US potash and phosphate producer, is a likely defendant -> legal overhang and pricing scrutiny -> modest underperformance.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:TSN",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A federal antitrust probe of the Big Four packers, of which Tyson is the largest listed one -> risk of penalties and constraints on beef margins -> Tyson lags.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-10",
+      "title": "Trump says Putin agreed to a holiday ceasefire and a 3,404-prisoner exchange",
+      "category": "diplomacy",
+      "regions": [
+        "US",
+        "RU",
+        "UA"
+      ],
+      "summary": "Trump said Putin agreed to two temporary year-end 'holiday' ceasefires in Ukraine and a 3,404-prisoner exchange. The CIA chief said Russia is unlikely to weigh a deal before spring, and Polymarket gives only 2% for a ceasefire by year-end and 12% by March.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.3,
+      "duration": "weeks",
+      "sources": [
+        "S001",
+        "S011",
+        "S032",
+        "S034",
+        "S115",
+        "S025",
+        "S165",
+        "S202"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EPOL",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "A temporary truce and prisoner swap -> brief easing of the immediate escalation risk -> Polish equities, -10% in 20 days, recover some of the risk premium. Prediction markets do not see a durable peace, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-11",
+      "title": "NATO reinforces eastern flank: Sweden deploys Patriots to Poland, Germany eyes anti-ballistic radars, Rutte rules out flank concessions",
+      "category": "defense",
+      "regions": [
+        "SE",
+        "PL",
+        "DE",
+        "EE",
+        "RU",
+        "UA",
+        "EU",
+        "GB"
+      ],
+      "summary": "Sweden deployed a Patriot system to Poland, Germany is in talks to place anti-ballistic radars on NATO's eastern flank, and Rutte said eastern positions are off the table in any peace talks. Estonia warned Russia could attack NATO by 2028, Russia warned against shooting down its missiles, and Putin hailed Russia's nuclear superiority. Ukraine passed a record defence budget, the UK pledged more Storm Shadows and a NATO group took over the US Army's Ukraine support role.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "months",
+      "sources": [
+        "S111",
+        "S113",
+        "S174",
+        "S195",
+        "S112",
+        "S193",
+        "S194",
+        "S160",
+        "S026",
+        "S065",
+        "S132",
+        "S094",
+        "S099",
+        "S234",
+        "S086",
+        "S096",
+        "S191"
+      ],
+      "impacts": [
+        {
+          "target": "theme:defense_europe",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Air-defence and radar deployments on the flank, Europe taking over the Ukraine support role from the US and record Ukrainian budgets -> sustained procurement -> European defence gains. WDEF is already +11% in 20 days and holiday-truce talk is a headwind, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-12",
+      "title": "Japan plans ¥66.3tn five-year defence budget as Hegseth urges more; North Korea fires missiles and China tests an orbital interceptor",
+      "category": "defense",
+      "regions": [
+        "JP",
+        "US",
+        "KP",
+        "CN"
+      ],
+      "summary": "Japan will spend ¥66.3 trillion on defence over five years after US Defense Secretary Hegseth urged a ramp-up. North Korea fired ballistic missiles on consecutive days, and a top US official said China tested a space weapon able to intercept missiles from orbit.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.35,
+      "duration": "years",
+      "sources": [
+        "S048",
+        "S139",
+        "S098",
+        "S108",
+        "S143"
+      ],
+      "impacts": [
+        {
+          "target": "theme:defense_us",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "A much larger Japanese budget relies heavily on US foreign military sales (missiles, F-35, Aegis), and Chinese space-weapon tests strengthen the case for US missile-defence funding -> more orders for US primes. ITA is only +2% in 20 days, so this is not priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-13",
+      "title": "Congress passes funding bill to avert government shutdown and advances Pentagon policy bill",
+      "category": "politics",
+      "regions": [
+        "US"
+      ],
+      "summary": "The Senate passed House-approved spending legislation, sending it to Trump and averting a shutdown after he warned a lapse would force troop withdrawals and foreign-aid cuts. Congress advanced the Pentagon policy bill while rejecting the 'Department of War' rebrand.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S121",
+        "S013",
+        "S107",
+        "S084"
+      ],
+      "impacts": [
+        {
+          "target": "theme:defense_us",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Funding continuity and an advancing defence authorisation -> no contracting freeze for the Pentagon -> steady award flow for US primes. This is a small effect because a shutdown was not the base case.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-14",
+      "title": "European Commission adopts new merger guidelines",
+      "category": "regulation",
+      "regions": [
+        "EU"
+      ],
+      "summary": "Executive Vice-President Ribera presented the Commission's new merger guidelines, the product of a review of about a year and a half.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.25,
+      "duration": "years",
+      "sources": [
+        "S216",
+        "S224"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EXV2.DE",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "The revised guidelines follow the push for scale and competitiveness -> better odds of approval for in-market consolidation, notably in fragmented European telecoms -> telecom stocks re-rate. The details are not in the digest, so confidence is low.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-15",
+      "title": "India to release bulk whisky imports held in a tariff row",
+      "category": "trade",
+      "regions": [
+        "IN",
+        "GB"
+      ],
+      "summary": "India will release bulk whisky shipments held up in a dispute over whether bulk imports should face a higher rate than bottled whisky.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.15,
+      "duration": "months",
+      "sources": [
+        "S244"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:DGE.L",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Held bulk Scotch released at the lower rate -> restored supply to Indian bottling operations -> volume and margin relief for Diageo, the largest Scotch exporter to India.",
+          "against_coverage": false
+        }
+      ]
+    }
+  ],
+  "trump_calls": []
+}
