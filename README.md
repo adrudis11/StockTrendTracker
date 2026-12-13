@@ -81,7 +81,9 @@ GitHub starts its own schedules hours late (runs set for 00:47 UTC started at 07
 ready before 07:30 Paris time, a free outside cron service starts the daily workflow at
 06:00 Paris time every day; the weekday run takes about three minutes. On Saturdays and
 Sundays the same call starts the weekly run instead (review, analysis, the week's picks;
-about six minutes), so one job covers both; Sunday only acts if Saturday's week wasn't
+about six minutes), so one job covers both; on Sunday, or any time the week is
+already recorded, it only refreshes the dashboard (free), and Sunday only redoes the
+week if Saturday's wasn't
 recorded. Nothing else starts the runs: GitHub's own schedules were removed on
 2026-11-14, since GitHub started them hours late. If the job fails, cron-job.org emails
 you (turn that on below), and Actions → Daily collection → Run workflow ("test"

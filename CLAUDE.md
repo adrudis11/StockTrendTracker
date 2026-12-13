@@ -54,7 +54,9 @@ first in a new session).
     `trigger: cron`. A second run that day only refreshes. On Saturdays and Sundays (UTC) its `weekly` job starts
     `weekly.yml` instead of collecting (`gh workflow run` with the workflow's token,
     `actions: write`), so the same cron call makes the week's picks on Saturday
-    morning; Sunday's does nothing once the week is recorded. Run by hand with "test"
+    morning; once the week is recorded (Sunday's call, or a manual run on a weekend)
+    the weekly run only refreshes the dashboard: prices-only ingest, `stt dashboard`,
+    publish; no API and no commit. Run by hand with "test"
     ticked to try it without committing.
   - `weekly.yml`, started on Saturday at 06:00 Paris by `daily.yml` (above), Sunday as
     a fallback; no schedules of its own: `stt

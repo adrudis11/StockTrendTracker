@@ -12,7 +12,8 @@
 # at 06:00 Paris time (STT_RUNNER = `off` pauses it there). GitHub's own schedules were
 # removed on 2026-11-14 at the owner's request, since GitHub started them hours late.
 # A run on Sunday still makes Saturday's picks, and a run for a week that is already
-# recorded does nothing (`stt weekly prepare` prints NOTHING TO DO). The theme priors are
+# recorded only refreshes the dashboard (`stt weekly prepare` prints NOTHING TO DO;
+# then latest prices and the page are published, with no API call and no commit). The theme priors are
 # refreshed when they are a month old (`stt weekly finish`). Rebuild the universe
 # (`stt universe build`) by hand now and then and review its diff.
 #
@@ -160,9 +161,16 @@ jobs:
             git pull --rebase origin "$GITHUB_REF_NAME"
           done
           git push origin "HEAD:$GITHUB_REF_NAME"
+      - name: Refresh the dashboard (the week is already recorded)
+        # Free: latest prices and the page as of today, no API call and no commit.
+        if: env.TEST != 'true' && steps.prepare.outputs.skip == 'true'
+        run: |
+          uv run stt ingest --skip rss --skip federal_register --skip gdelt_events \
+            --skip gdelt_doc --skip polymarket
+          uv run stt dashboard
       - name: Build the dashboard site
         id: site
-        if: env.TEST != 'true' && steps.prepare.outputs.skip != 'true'
+        if: env.TEST != 'true'
         run: |
           uv run stt site
           echo "publish=true" >> "$GITHUB_OUTPUT"
