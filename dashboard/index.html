@@ -77,7 +77,7 @@
       <b data-draw="s-events" data-source="summary" data-field="events" data-row="0">—</b> political and geopolitical events.
     </p>
     <nav class="stt-nav" aria-label="Sections">
-      <a href="#today">Today</a><a href="#picks">This week's picks</a><a href="#insiders">Insider buying</a><a href="#open-picks">Open picks</a><a href="#progress">Learning progress</a><a href="#week-news">News this week</a><a href="#odds">Prediction markets</a><a href="#trump">Trump tracker</a><a href="#track-record">Track record</a><a href="#learning">How the analysis is doing</a><a href="#congress">Congress trades</a><a href="#events">This week's events</a>
+      <a href="#today">Today</a><a href="#picks">This week's picks</a><a href="#insiders">Insider buying</a><a href="#congress">Congress trades</a><a href="#open-picks">Open picks</a><a href="#progress">Learning progress</a><a href="#week-news">News this week</a><a href="#odds">Prediction markets</a><a href="#trump">Trump tracker</a><a href="#track-record">Track record</a><a href="#learning">How the analysis is doing</a><a href="#events">This week's events</a>
     </nav>
   </header>
 
@@ -144,6 +144,20 @@
       </table>
     </div>
     <p class="stt-note" data-unless="n_insiders" hidden>No open-market purchases by insiders filed in the last 30 days.</p>
+  </section>
+
+  <section class="stt-card" id="congress">
+    <h2>Congress trades</h2>
+    <p class="stt-note">Stock trades by members of the US House, from their official STOCK Act filings, disclosed in the last 30 days. Trades are reported up to 45 days after they happen, and automatic dividend reinvestments are left out. Score: purchases count by size, sales count half. Highest score first, as in Insider buying: the strongest net buying at the top.</p>
+    <p class="stt-note">Weight in this week's picks: <b data-draw="s-tw" data-source="summary" data-field="tracker_weight" data-row="0">—</b>% at most, set by the tracker's own backtest. It's also logged as a separate strategy in the track record, so its real results show up there.</p>
+    <p class="stt-note" data-if="n_congress" hidden>House filings give amount ranges, not prices, so Price then is an estimate: the stock's close on each trade date, weighted by the size of the trade, over their purchases where members were net buyers and their sales where they were net sellers. Now is the close on <b data-draw="s-cpx" data-source="summary" data-field="prices_as_of" data-row="0">—</b>, and Since the move from Price then.</p>
+    <div class="stt-wrap" data-if="n_congress" hidden>
+      <table class="stt-t" data-source="congress" data-row-key="ticker">
+        <thead><tr><th data-field="ticker">Ticker</th><th data-field="name" class="opt">Name</th><th data-field="score" class="num">Score</th><th data-field="buyers" class="num">Buyers</th><th data-field="sellers" class="num">Sellers</th><th data-field="price_then" class="num">Price then (est.)</th><th data-field="now" class="num">Now</th><th data-field="since" class="num">Since</th><th data-field="members" class="opt">Members</th><th data-field="last_filed" class="opt">Last filed</th></tr></thead>
+        <tbody data-draw="congress"></tbody>
+      </table>
+    </div>
+    <p class="stt-note" data-unless="n_congress" hidden>No stock trades disclosed by House members in the last 30 days.</p>
   </section>
 
   <section class="stt-card" id="open-picks">
@@ -300,20 +314,6 @@
         </div>
       </div>
     </div>
-  </section>
-
-  <section class="stt-card" id="congress">
-    <h2>Congress trades</h2>
-    <p class="stt-note">Stock trades by members of the US House, from their official STOCK Act filings, disclosed in the last 30 days. Trades are reported up to 45 days after they happen, and automatic dividend reinvestments are left out. Score: purchases count by size, sales count half.</p>
-    <p class="stt-note">Weight in this week's picks: <b data-draw="s-tw" data-source="summary" data-field="tracker_weight" data-row="0">—</b>% at most, set by the tracker's own backtest. It's also logged as a separate strategy in the track record, so its real results show up there.</p>
-    <p class="stt-note" data-if="n_congress" hidden>House filings give amount ranges, not prices, so Price then is an estimate: the stock's close on each trade date, weighted by the size of the trade, over their purchases where members were net buyers and their sales where they were net sellers. Now is the close on <b data-draw="s-cpx" data-source="summary" data-field="prices_as_of" data-row="0">—</b>, and Since the move from Price then.</p>
-    <div class="stt-wrap" data-if="n_congress" hidden>
-      <table class="stt-t" data-source="congress" data-row-key="ticker">
-        <thead><tr><th data-field="ticker">Ticker</th><th data-field="name" class="opt">Name</th><th data-field="score" class="num">Score</th><th data-field="buyers" class="num">Buyers</th><th data-field="sellers" class="num">Sellers</th><th data-field="price_then" class="num">Price then (est.)</th><th data-field="now" class="num">Now</th><th data-field="since" class="num">Since</th><th data-field="members" class="opt">Members</th><th data-field="last_filed" class="opt">Last filed</th></tr></thead>
-        <tbody data-draw="congress"></tbody>
-      </table>
-    </div>
-    <p class="stt-note" data-unless="n_congress" hidden>No stock trades disclosed by House members in the last 30 days.</p>
   </section>
 
   <section class="stt-card" id="events">

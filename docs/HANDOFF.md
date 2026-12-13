@@ -82,17 +82,12 @@ time doesn't matter.
    - Check `src/stocktrend/ingest/prices.py` and its stale check, and how
      `report/dashboard.py` and `evaluate.py` read European prices, before trusting
      European results.
-2. **Weekly review proposals from 11-07** (`data/reviews/2026-11-07.md`), not applied
-   yet:
-   - `config/exposures.yaml`, `shipping_disruption`: lower BOAT's weight by 0.3. It
-     tracked oil sentiment, not tanker war risk.
-   - The analysis prompt (now `prompts/weekly_analysis.md`), a no-stacking rule: no new call on a theme already
-     called the same way in the last 3 sessions without a new physical or official
-     fact.
-   - The analysis prompt: a leader's remark on trade is not policy. Keep the
-     size small until official text confirms it.
-   - The 11-05 test review also suggested: cap confidence when the main proxy has
-     already moved 10% or more in 20 days, and anchor rates calls to market pricing.
+2. **Weekly review proposals: applied on 2026-12-13** (the reviews of 11-07 to 12-12),
+   where the one-month results supported them; see the 2026-12-13 entry in
+   `docs/PLAN.md`. Left out: BA.L in `defense_europe` (4 of 8 one-month picks right,
+   +0.5%: the cut rested on 1-week results) and BOAT (the 11-14 review withdrew it).
+   Check in the next reviews whether the airline and EPOL calls improve, and whether
+   the analysis follows the new "Before adding a call" checklist in the prompt.
 3. **Weekday extras, built 2026-11-10 and all free:** the watch on open picks
    (`tracking/watch.py`: each case now against the pick, flags for earnings, filings
    and news), a Today card with what changed and the data health, News this week,

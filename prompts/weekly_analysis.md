@@ -117,6 +117,32 @@ already moved a lot (e.g. oil +11% in 20 days, or +6% this week), lower magnitud
 confidence, say so in the rationale, or look for the second-order effect markets
 haven't priced yet.
 
+**Before adding a call, check it against the open ones.** The weekly reviews of
+2026-11-07 to 2026-12-12 found one repeated mistake: the same oil-down call was made
+every week from 11-05 to 12-05 and stacked up in the score, while airline and energy
+stocks stopped following crude; it lost on 14 one-month legs in one week. So:
+- **One story, one call.** Map a story to one theme, not to two that share members.
+  Don't repeat a call made in the last three events files unless something new
+  happened: a physical or official fact, not more of the same incidents. Say what is
+  new in the rationale.
+- **Do the stocks still follow the driver?** For themes priced off a commodity (oil,
+  gas, critical minerals), compare the members' own 5- and 20-day moves with the
+  commodity's. If they haven't tracked it lately, or have already moved the called
+  way, skip the call or cap confidence at 0.35. A policy headline rarely beats a
+  falling commodity within a month.
+- **No contradictions.** Don't make calls that imply opposite moves for the same
+  stocks (e.g. `ukraine_peace_reconstruction` up with `defense_europe` up, or a
+  sector ETF against a direct call on one of its largest holdings). Don't flip a
+  theme's direction, or call against an open pick, without naming the new fact.
+- **Stretched themes.** If a theme has already moved 15% or more in 20 days and
+  earlier events point the same way, keep a further same-direction call small
+  (magnitude ≤ 0.3) unless it adds new supply or demand facts.
+- **Words are not policy.** A leader's remark on tariffs or trade isn't policy until
+  official text confirms it (a proclamation, a Federal Register notice): keep it
+  small and name the source. After an election, call policy effects only where a
+  concrete legislative or regulatory step falls within the month; otherwise keep
+  confidence at 0.40 or less.
+
 **Coverage vs what is happening.** News coverage can be one-sided, sensational, late,
 or framed to push a view, and headlines sometimes say the opposite of what the facts
 underneath show. Base calls on what happened, not on how it is framed:

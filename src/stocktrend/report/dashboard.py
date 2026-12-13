@@ -573,7 +573,8 @@ def _result_row(e: Any, o: Any, book: Any, names: dict[Any, Any]) -> dict[str, A
 
 
 def congress_rows(day: str) -> list[dict[str, Any]]:
-    """The strongest net buying and selling by House members, disclosed in 30 days."""
+    """House members' trades disclosed in 30 days, highest score first (as in Insider
+    buying): the strongest net buying at the top, net selling only if room is left."""
     from datetime import date
 
     from stocktrend.trackers import congress, insiders
@@ -584,7 +585,7 @@ def congress_rows(day: str) -> list[dict[str, Any]]:
     sig = congress.signal(trades, as_of)
     if sig.empty:
         return []
-    sig = sig.reindex(sig["score"].abs().sort_values(ascending=False).index).head(CONGRESS_ROWS)
+    sig = sig.sort_values("score", ascending=False).head(CONGRESS_ROWS)
     window = congress.recent(trades, as_of)
     closes = _closes(list(sig.index), day)
     sec_names = insiders.company_names()  # for stocks outside our universe

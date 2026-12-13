@@ -861,3 +861,30 @@ is a fallback that does nothing once the week is recorded. The owner then had
 GitHub's own schedules removed from both workflows: the cron call is the only start.
 If it fails, cron-job.org emails the owner, and a missed weekday leaves no gap in the
 news (the next run reads since the last digest).
+
+2026-12-13, review proposals applied: the owner asked for the weekly reviews'
+improvements to be implemented. The unattended reviews of 11-07 to 12-12 proposed
+changes they couldn't make; these were checked against the one-month results and the
+ones that held up were applied.
+- `config/exposures.yaml`:
+  - UAL and DAL down 0.3 in both `oil_supply_shock` (-1 to -0.7) and
+    `middle_east_escalation` (-0.8 to -0.5): 0 of 4 one-month longs right each, about
+    -7% and -6%. LUV kept: 5 of 6 right.
+  - EPOL down 0.3 in `ukraine_peace_reconstruction` (1 to 0.7): 0 of 4, proposed by
+    three reviews.
+  - EQT down 0.3 in `eu_gas_shock` (0.6 to 0.3): 3 of 9; it moves with US energy,
+    not European gas.
+  - Not applied: BA.L in `defense_europe` (4 of 8 at one month, +0.5%; the proposal
+    rested on 1-week results) and BOAT (withdrawn by the 11-14 review).
+- `prompts/weekly_analysis.md`: one "Before adding a call" checklist instead of eight
+  separate rules, since they described one mistake (the same oil-down call made
+  every week from 11-05 to 12-05 while airline and energy stocks stopped following
+  crude; it lost on 14 one-month legs in one week): one story, one call, and no
+  repeats without a new fact; check that a commodity theme's stocks still follow the
+  commodity, else skip or cap confidence at 0.35; no contradictory calls or flips
+  without a new fact; small calls on themes already up 15% or more in 20 days;
+  remarks aren't policy, and post-election policy calls need a concrete step within
+  the month.
+
+Dashboard: Congress trades moved right below Insider buying and sorted like it,
+highest score first (net buying at the top), instead of by the size of the score.

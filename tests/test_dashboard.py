@@ -32,6 +32,9 @@ def test_dashboard_datasets_from_committed_day() -> None:
     for r in data["congress"]:  # estimated price on the trade dates, and where it is now
         if r["price_then"] and r["now"]:
             assert r["since"] == round(100 * (r["now"] / r["price_then"] - 1), 1)
+    for name in ("insiders", "congress"):  # both highest score first
+        scores = [r["score"] for r in data[name]]
+        assert scores == sorted(scores, reverse=True), name
     assert all(p["last_close"] > 0 for p in data["picks"])  # the price each pick was made at
 
 

@@ -81,8 +81,8 @@ themes:
       XOP: 1
       OIH: 0.7
       EXH1.DE: 1
-      DAL: -1
-      UAL: -1
+      DAL: -0.7  # was -1; review 12-12: 0/4 one-month longs, -5.7%
+      UAL: -0.7  # was -1; review 12-12: 0/4 one-month longs, -7.1%
       LUV: -0.8
       CCL: -0.7
       RCL: -0.7
@@ -97,7 +97,7 @@ themes:
     description: Disruption to gas or LNG supply into Europe that lifts TTF prices.
     driver: TTF=F
     members:
-      EQT: 0.6
+      EQT: 0.3  # was 0.6; review 11-14: tracks XLE, not TTF; 3/9 one-month
       EXE: 0.6
       CF: 0.6
       BAS.DE: -1
@@ -225,8 +225,8 @@ themes:
       GDX: 0.6
       NEM: 0.5
       BOAT: 0.6
-      DAL: -0.8
-      UAL: -0.8
+      DAL: -0.5  # was -0.8; review 12-12
+      UAL: -0.5  # was -0.8; review 12-12
       IAG.L: -0.8
       EZJ.L: -0.8
       JETS: -0.8
@@ -269,7 +269,7 @@ themes:
       UCG.MI: 0.4
       BAS.DE: 0.4
       EXV7.DE: 0.4
-      EPOL: 1
+      EPOL: 0.7  # was 1; reviews 11-28 to 12-12: 0/4 one-month
       VGK: 0.4
       RHM.DE: -0.7
       WDEF.MI: -0.7
