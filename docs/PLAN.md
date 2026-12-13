@@ -888,3 +888,13 @@ ones that held up were applied.
 
 Dashboard: Congress trades moved right below Insider buying and sorted like it,
 highest score first (net buying at the top), instead of by the size of the score.
+
+2026-12-13, insider score: each insider who bought now counts once, by the total they
+bought in the window (`trackers/insiders.signal`), instead of once per Form 4 line.
+One purchase filed in several lots used to count several times: Coherent's score of
+12.1 came from one person's $52M purchase filed as 3 lines; it is now 4.7. Several
+insiders buying still add up. This changes the insider ranking on the dashboard, the
+insider factor in the score (weight 0 for now) and which stocks the `insiders`
+strategy logs from the next weekly run (2026-12-19); its earlier ledger lines stay as
+they were. The monthly backtest that sets the insider weight uses the new score at
+its next refresh.

@@ -469,10 +469,13 @@ def signal(
 ) -> pd.DataFrame:
     """Per-ticker insider buying from filings in the ``window_days`` before ``as_of``.
 
-    ``score`` sums ``purchase_weight`` over open-market purchases, so several insiders
-    or big purchases count more. Sales don't lower it (see the module docstring) but
-    are counted. Only filings dated before ``as_of`` (public that morning) and trades
-    from the last ``max_trade_age_days`` count. ``avg_price`` is what the buyers paid
+    ``score`` sums ``purchase_weight`` over the insiders who bought, each insider once,
+    by the total they bought: several insiders or bigger purchases count more, but one
+    purchase filed in several lots (or several days of one person's buying) doesn't
+    count several times (until 2026-12-13 each filing line counted). Sales don't
+    lower it (see the module docstring) but are counted. Only filings dated before
+    ``as_of`` (public that morning) and trades from the last ``max_trade_age_days``
+    count. ``avg_price`` is what the buyers paid
     per share on average (dollar-weighted), ``last_buy`` their latest purchase date.
     """
     columns = ["ticker", "score", "buyers", "sellers", "bought", "sold", "avg_price",
@@ -495,7 +498,9 @@ def signal(
         rows.append(
             {
                 "ticker": str(ticker),
-                "score": round(sum(purchase_weight(v) for v in buys["value"]), 3),
+                "score": round(
+                    sum(purchase_weight(v) for v in buys.groupby("owner")["value"].sum()), 3
+                ),
                 "buyers": len(buyers),
                 "sellers": sells["owner"].nunique(),
                 "bought": round(float(buys["value"].sum())),

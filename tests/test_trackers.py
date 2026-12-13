@@ -439,6 +439,22 @@ def test_insider_signal_counts_purchases_only() -> None:
     assert insiders.note(sig.loc["MSFT"].to_dict()) is None
 
 
+def test_insider_signal_counts_each_insider_once() -> None:
+    """One purchase filed in three lots counts as one $3M purchase, not three $1M ones."""
+    d = date(2026, 12, 13)
+    lots = [("COHR", "A", 1_000_000.0)] * 3 + [("ETN", "B", 500_000.0), ("ETN", "C", 500_000.0)]
+    trades = pd.DataFrame([
+        {"accession": f"a{i}", "filed": d - timedelta(days=2), "ticker": t, "owner": o,
+         "role": "Director", "code": "P", "tx_date": d - timedelta(days=4), "shares": 1.0,
+         "value": v, "plan": False}
+        for i, (t, o, v) in enumerate(lots)
+    ])  # fmt: skip
+    sig = insiders.signal(trades, d)
+    assert sig.loc["COHR", "score"] == pytest.approx(np.log10(3_000), abs=1e-3)  # one, $3M
+    assert sig.loc["ETN", "score"] == pytest.approx(2 * np.log10(500), abs=1e-3)  # two buyers
+    assert list(sig.index) == ["ETN", "COHR"]  # two insiders buying beat one, here
+
+
 def test_insiders_report_section() -> None:
     from stocktrend.report.render import insiders_markdown
 
