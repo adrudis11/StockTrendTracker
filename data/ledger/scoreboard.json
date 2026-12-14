@@ -1,6 +1,6 @@
 {
- "matured": 1263,
- "open": 326,
+ "matured": 1273,
+ "open": 316,
  "rows": [
   {
    "strategy": "congress",
@@ -46,21 +46,21 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "avoid",
-   "n": 50,
-   "hit_rate": 0.46,
-   "mean_excess": 0.01212,
-   "median_excess": -0.00255,
-   "t_stat": 1.48
+   "n": 52,
+   "hit_rate": 0.481,
+   "mean_excess": 0.01227,
+   "median_excess": -0.00138,
+   "t_stat": 1.56
   },
   {
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 93,
-   "hit_rate": 0.624,
-   "mean_excess": 0.01802,
-   "median_excess": 0.01268,
-   "t_stat": 2.61
+   "n": 97,
+   "hit_rate": 0.639,
+   "mean_excess": 0.02393,
+   "median_excess": 0.01717,
+   "t_stat": 3.24
   },
   {
    "strategy": "insiders",
@@ -106,21 +106,21 @@
    "strategy": "momentum",
    "horizon": 20,
    "side": "avoid",
-   "n": 50,
-   "hit_rate": 0.56,
-   "mean_excess": 0.0282,
+   "n": 51,
+   "hit_rate": 0.549,
+   "mean_excess": 0.0259,
    "median_excess": 0.01608,
-   "t_stat": 1.24
+   "t_stat": 1.16
   },
   {
    "strategy": "momentum",
    "horizon": 20,
    "side": "long",
-   "n": 100,
-   "hit_rate": 0.64,
-   "mean_excess": 0.02394,
-   "median_excess": 0.02277,
-   "t_stat": 3.85
+   "n": 101,
+   "hit_rate": 0.644,
+   "mean_excess": 0.02399,
+   "median_excess": 0.02294,
+   "t_stat": 3.9
   },
   {
    "strategy": "random",
@@ -146,11 +146,11 @@
    "strategy": "random",
    "horizon": 20,
    "side": "avoid",
-   "n": 50,
-   "hit_rate": 0.32,
-   "mean_excess": -0.03507,
+   "n": 52,
+   "hit_rate": 0.327,
+   "mean_excess": -0.03621,
    "median_excess": -0.03557,
-   "t_stat": -3.73
+   "t_stat": -3.76
   },
   {
    "strategy": "random",
@@ -206,23 +206,23 @@
  "calibration": [
   {
    "bucket": "(0.55, 0.6]",
-   "n": 70,
-   "predicted": 0.58,
-   "observed": 0.629
+   "n": 73,
+   "predicted": 0.581,
+   "observed": 0.644
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 54,
+   "n": 55,
    "predicted": 0.621,
-   "observed": 0.593
+   "observed": 0.6
   },
   {
    "bucket": "(0.65, 0.7]",
-   "n": 19,
-   "predicted": 0.667,
-   "observed": 0.263
+   "n": 21,
+   "predicted": 0.669,
+   "observed": 0.333
   }
  ],
- "brier": 0.2539,
+ "brier": 0.2493,
  "enough_data": true
 }
