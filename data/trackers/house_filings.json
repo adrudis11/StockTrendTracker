@@ -8924,6 +8924,13 @@
 "trades": 3,
 "year": "2026"
 },
+"20037936": {
+"filed": "2026-12-14",
+"member": "Jonathan Jackson",
+"status": "parsed",
+"trades": 8,
+"year": "2026"
+},
 "20037940": {
 "filed": "2026-12-08",
 "member": "Maria Elvira Salazar",
@@ -8994,6 +9001,13 @@
 "trades": 0,
 "year": "2026"
 },
+"20037982": {
+"filed": "2026-12-14",
+"member": "Suzan K. DelBene",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
 "20037987": {
 "filed": "2026-12-07",
 "member": "Carol Devine Miller",
@@ -9013,6 +9027,13 @@
 "member": "David J. Taylor",
 "status": "parsed",
 "trades": 4,
+"year": "2026"
+},
+"20038041": {
+"filed": "2026-12-14",
+"member": "Rudy C. Yakym",
+"status": "no_stock_trades",
+"trades": 0,
 "year": "2026"
 },
 "8220118": {
