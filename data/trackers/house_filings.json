@@ -9001,6 +9001,13 @@
 "trades": 0,
 "year": "2026"
 },
+"20037978": {
+"filed": "2026-12-15",
+"member": "Josh Gottheimer",
+"status": "parsed",
+"trades": 11,
+"year": "2026"
+},
 "20037982": {
 "filed": "2026-12-14",
 "member": "Suzan K. DelBene",
@@ -9029,11 +9036,25 @@
 "trades": 4,
 "year": "2026"
 },
+"20038026": {
+"filed": "2026-12-15",
+"member": "Gilbert Cisneros",
+"status": "parsed",
+"trades": 77,
+"year": "2026"
+},
 "20038041": {
 "filed": "2026-12-14",
 "member": "Rudy C. Yakym",
 "status": "no_stock_trades",
 "trades": 0,
+"year": "2026"
+},
+"20038054": {
+"filed": "2026-12-15",
+"member": "William R. Timmons",
+"status": "parsed",
+"trades": 1,
 "year": "2026"
 },
 "8220118": {
