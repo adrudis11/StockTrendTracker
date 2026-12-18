@@ -48,6 +48,13 @@
 "trades": 12,
 "year": "2024"
 },
+"20021826": {
+"filed": "2026-12-16",
+"member": "Grace Meng",
+"status": "parsed",
+"trades": 3,
+"year": "2026"
+},
 "20022577": {
 "filed": "2026-07-19",
 "member": "William R. Timmons",
@@ -8987,6 +8994,13 @@
 "trades": 1,
 "year": "2026"
 },
+"20037968": {
+"filed": "2026-12-16",
+"member": "Mark Messmer",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
 "20037974": {
 "filed": "2026-12-08",
 "member": "John J Mr McGuire",
@@ -9034,6 +9048,13 @@
 "member": "David J. Taylor",
 "status": "parsed",
 "trades": 4,
+"year": "2026"
+},
+"20038024": {
+"filed": "2026-12-16",
+"member": "Scott H. Peters",
+"status": "no_stock_trades",
+"trades": 0,
 "year": "2026"
 },
 "20038026": {
