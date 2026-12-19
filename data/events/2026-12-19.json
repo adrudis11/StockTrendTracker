@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-19",
+  "market_view": "Risk appetite returned this week. The S&P 500 rose 3.5%, the Nasdaq-100 5.8% and semis 10.2%, while the VIX fell 25% to 17.4. Trump said the China chip-export dispute was 'straightened out', even though Commerce blacklisted 47 more entities. Brent rose 6.2% to $90 as Iran took tanker attacks beyond Hormuz in a declared 'new phase'. Blockade-end odds stay low (12% by January), but US-Iran ceasefire odds are holding (62% through year-end). Europe lagged: the STOXX 600 fell 1.7% and European defence 2.9% as Russia confirmed holiday ceasefires and the war's largest prisoner swap took place, though durable-ceasefire odds are only 7% by year-end and 17% by March. The ECB hiked for a third time and the Bank of England unexpectedly held. A January Fed hike is priced at 82% and the 10-year is near 5%. The G20 in Miami produced US trade deals with India, Vietnam and Colombia, and the EU and India signed their FTA.",
+  "events": [
+    {
+      "id": "2026-12-19-01",
+      "title": "Iran extends tanker attacks beyond the Strait of Hormuz in a 'new phase'; Brent up 6% on the week",
+      "category": "conflict",
+      "regions": [
+        "IR",
+        "US",
+        "QA",
+        "SA",
+        "YE",
+        "KW"
+      ],
+      "summary": "The IRGC declared a 'new phase' in Hormuz management. Iran hit at least eight tankers in one day, set four ablaze and began attacking ships outside the strait; a Qatari LNG carrier was damaged and QatarEnergy cut supply to India's Petronet by a third. The Houthis claimed attacks on Jeddah port and a Saudi oil pipeline. The US added sanctions on Iran's petroleum and petrochemical trade, and Brent gained more than 5% on the week to about $90.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.5,
+      "duration": "weeks",
+      "sources": [
+        "S001",
+        "S010",
+        "S018",
+        "S019",
+        "S020",
+        "S025",
+        "S032",
+        "S035",
+        "S038",
+        "S051",
+        "S056",
+        "S095",
+        "S097",
+        "S132",
+        "S143",
+        "S169",
+        "S181",
+        "S197",
+        "S203",
+        "S211",
+        "S221",
+        "S052",
+        "S069",
+        "S147",
+        "S207",
+        "S128",
+        "S055",
+        "S206",
+        "S087",
+        "S075",
+        "S060",
+        "S246"
+      ],
+      "impacts": [
+        {
+          "target": "theme:middle_east_escalation",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "New fact: Iran now hits tankers outside the strait, up to eight a day, and Qatar cut LNG to India -> bypass routes are less safe and the oil premium rebuilds -> energy majors beat airlines. This repeats last week's call; Brent (+6.2%) and JETS (-4.3%) have already moved and ceasefire odds hold at 62%, so it is kept small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-02",
+      "title": "LNG investment wave: Exxon-led $14bn Papua LNG FID, three more Rio Grande LNG trains, Venture Global-PetroChina 20-year deal",
+      "category": "energy",
+      "regions": [
+        "US",
+        "PG",
+        "MZ",
+        "CN",
+        "SG"
+      ],
+      "summary": "ExxonMobil, TotalEnergies and Santos approved the $14bn Papua LNG project, and Exxon is reported to be close to approving Mozambique LNG. TotalEnergies and NextDecade will develop three more trains at Rio Grande LNG. Venture Global signed a 20-year supply deal with PetroChina, and Trump said he is working on an oil deal with China. Goldman expects the Hormuz disruption to spur global energy investment.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.3,
+      "duration": "years",
+      "sources": [
+        "S012",
+        "S088",
+        "S102",
+        "S027",
+        "S031",
+        "S066",
+        "S061",
+        "S085"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BKR",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "New FIDs this week (Papua LNG, Rio Grande trains 6-8) on top of earlier approvals -> more orders for liquefaction turbines and compressors -> Baker Hughes, the leading LNG equipment supplier, gains whatever crude does. This follows the 12-05 call, and the new fact is the additional FIDs.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-03",
+      "title": "US signs trade deals with India and Vietnam at G20, concludes talks with Colombia; Canada 'almost there'",
+      "category": "trade",
+      "regions": [
+        "US",
+        "IN",
+        "VN",
+        "CO",
+        "CA",
+        "MX"
+      ],
+      "summary": "At the G20 in Miami the US signed trade deals with India and Vietnam. Vietnam cuts tariffs on nearly all US goods and commits to buy Boeing planes. The US and Colombia concluded talks, Canada says a US tariff deal is 'almost there', and Mexico left without a deal. Indian shares rose on the US agreement.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.4,
+      "duration": "months",
+      "sources": [
+        "S002",
+        "S006",
+        "S009",
+        "S017",
+        "S043",
+        "S072",
+        "S164",
+        "S165",
+        "S177",
+        "S107",
+        "S168",
+        "S057"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BA",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.5,
+          "horizon_days": 20,
+          "rationale": "The Vietnam deal explicitly includes Boeing aircraft purchases, and trade deals keep using plane orders as currency -> more orders and backlog visibility -> Boeing gains.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:INDA",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.5,
+          "horizon_days": 20,
+          "rationale": "A signed US-India deal lowers the tariff overhang, and the EU-India FTA was signed the same week -> better export and investment outlook -> Indian equities beat. Part of this was priced on day one (S164, S165).",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-04",
+      "title": "EU and India sign free trade agreement; Canada and India conclude trade deal",
+      "category": "trade",
+      "regions": [
+        "EU",
+        "IN",
+        "CA"
+      ],
+      "summary": "The EU and India signed a landmark free trade agreement in Brussels, confirmed in official Commission statements. Canada and India concluded talks on a deal cutting tariffs on over 95% of trade.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.35,
+      "duration": "years",
+      "sources": [
+        "S013",
+        "S223",
+        "S236",
+        "S237",
+        "S003",
+        "S163",
+        "S198"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:RI.PA",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Signed FTA (official) -> India's prohibitive tariffs on EU wines and spirits are set to fall -> better access for Pernod Ricard, whose India business is one of its largest growth markets.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-05",
+      "title": "Trump threatens to pull US troops from South Korea unless a trade deal is reached",
+      "category": "trade",
+      "regions": [
+        "US",
+        "KR",
+        "KP"
+      ],
+      "summary": "Trump threatened to withdraw US troops from South Korea unless Seoul reaches a trade deal, and separately said he may meet North Korea's Kim Jong-un next year.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.3,
+      "duration": "weeks",
+      "sources": [
+        "S008",
+        "S098"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EWY",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "Linking the security guarantee to trade terms -> pressure for Korean concessions and a higher security risk premium -> Korean equities lag. These are words without policy text, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-06",
+      "title": "ECB raises rates for the third time this year; Bank of England unexpectedly holds at 4%",
+      "category": "central_bank",
+      "regions": [
+        "EU",
+        "GB"
+      ],
+      "summary": "The ECB raised rates for the third time this year. The Bank of England held Bank Rate at 4% but warned of possible rises ahead, after markets had priced an 86% chance of a December hike.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.35,
+      "duration": "weeks",
+      "sources": [
+        "S172",
+        "S188",
+        "S201",
+        "S005",
+        "S080",
+        "S142",
+        "S123",
+        "S200",
+        "S225"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BTRW.L",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "The BoE held when a hike had been priced at 86% -> a lower UK mortgage-rate path than expected -> rate-sensitive UK housebuilders like Barratt Redrow gain. The warning of possible rises caps the size. No new euro-rates call, since the ECB hike was expected and already called.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-07",
+      "title": "NATO agency awards €2.42bn Patriot interceptor contract for four allies; EU pays out SAFE defence loans",
+      "category": "defense",
+      "regions": [
+        "NATO",
+        "DE",
+        "EU",
+        "LV",
+        "LT",
+        "RO",
+        "IL",
+        "GB"
+      ],
+      "summary": "NATO's procurement agency awarded a €2.42bn contract for Patriot interceptor missiles on behalf of four allies. The EU paid Latvia, Lithuania and Romania over €2.1bn under the SAFE defence instrument. Israel signed a missile deal with Germany, while the UK may redefine defence spending to meet the NATO target.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S059",
+        "S127",
+        "S231",
+        "S084",
+        "S162",
+        "S096",
+        "S218"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:RTX",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "New official fact: a signed multinational Patriot interceptor order follows the air-defence push called on 12-05 -> missile backlog for Raytheon, the Patriot prime -> RTX gains. It is a US name, so it is less exposed to the European defence pullback on holiday-ceasefire talk.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-08",
+      "title": "EU sanctions Iranian cyber unit over supermarket freezer attacks; UK blames Russia for energy-sector cyberattack",
+      "category": "sanctions",
+      "regions": [
+        "EU",
+        "IR",
+        "GB",
+        "RU"
+      ],
+      "summary": "The EU sanctioned Iranian state actors over cyberattacks that disabled freezers in European supermarkets. The UK accused Russia of a cyberattack on its energy sector and sanctioned an FSB cyber unit. Microsoft's president said the tech industry is struggling with cyberattacks.",
+      "certainty": "confirmed",
+      "novelty": 0.9,
+      "severity": 0.35,
+      "duration": "months",
+      "sources": [
+        "S034",
+        "S064",
+        "S065",
+        "S040",
+        "S108",
+        "S111",
+        "S189"
+      ],
+      "impacts": [
+        {
+          "target": "theme:cyber_threat",
+          "direction": 1,
+          "magnitude": 0.2,
+          "confidence": 0.5,
+          "horizon_days": 20,
+          "rationale": "Officially attributed state attacks on retail cold chains and the energy grid -> pressure on operators and governments to raise security spending and mandates -> cybersecurity vendors gain. The theme has not been called recently.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-09",
+      "title": "Zoetis set to face EU antitrust charges over rival dog pain medicine",
+      "category": "regulation",
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "summary": "According to sources cited by Reuters, the European Commission is set to charge Zoetis with antitrust violations related to a rival dog pain medicine.",
+      "certainty": "rumor",
+      "novelty": 0.9,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S159"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:ZTS",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "A Statement of Objections -> fine risk and possible remedies around its pain franchise (Librela) -> mild pressure on Zoetis. It rests on sourced reporting, so it is kept small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-10",
+      "title": "FTC and DOJ make 'reverse acquihires' reportable under HSR merger rules",
+      "category": "regulation",
+      "regions": [
+        "US"
+      ],
+      "summary": "The FTC and DOJ declared that reverse acquihires, where a company hires a startup's staff and licenses its technology without buying it, are reportable under the Hart-Scott-Rodino antitrust law.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.2,
+      "duration": "years",
+      "sources": [
+        "S249"
+      ],
+      "impacts": [
+        {
+          "target": "theme:big_tech_regulation",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "Closes the route Big Tech used to buy AI talent without merger review -> slower, costlier AI deal-making and more antitrust exposure -> mild pressure on Alphabet and Meta.",
+          "against_coverage": false
+        }
+      ]
+    }
+  ],
+  "trump_calls": [
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "stance": "positive",
+      "explicit": false,
+      "said_on": "2026-12-15",
+      "quote": "Says Jensen Huang may work for China if the US treats him badly and that he discussed Huang with Xi; later says Bessent and Lutnick 'straightened out' the China chip export dispute",
+      "sources": [
+        "S036",
+        "S011",
+        "S134",
+        "S029"
+      ]
+    },
+    {
+      "ticker": "BA",
+      "company": "Boeing",
+      "stance": "positive",
+      "explicit": false,
+      "said_on": "2026-12-14",
+      "quote": "Says the Vietnam and India trade deals, including Boeing plane purchases, will boost American agriculture, defence and aerospace",
+      "sources": [
+        "S009",
+        "S072"
+      ]
+    }
+  ]
+}

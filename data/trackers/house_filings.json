@@ -9043,6 +9043,13 @@
 "trades": 0,
 "year": "2026"
 },
+"20038013": {
+"filed": "2026-12-17",
+"member": "Steve Cohen",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
 "20038015": {
 "filed": "2026-12-10",
 "member": "David J. Taylor",
@@ -9069,6 +9076,13 @@
 "member": "Rudy C. Yakym",
 "status": "no_stock_trades",
 "trades": 0,
+"year": "2026"
+},
+"20038047": {
+"filed": "2026-12-17",
+"member": "Thomas H. Kean",
+"status": "parsed",
+"trades": 7,
 "year": "2026"
 },
 "20038054": {
