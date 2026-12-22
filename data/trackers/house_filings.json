@@ -8910,6 +8910,13 @@
 "trades": 1,
 "year": "2026"
 },
+"20036884": {
+"filed": "2026-12-18",
+"member": "John James",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
 "20036891": {
 "filed": "2026-11-21",
 "member": "Ed Case",
@@ -9069,6 +9076,13 @@
 "member": "Gilbert Cisneros",
 "status": "parsed",
 "trades": 77,
+"year": "2026"
+},
+"20038037": {
+"filed": "2026-12-18",
+"member": "Dan Newhouse",
+"status": "parsed",
+"trades": 26,
 "year": "2026"
 },
 "20038041": {
@@ -10425,6 +10439,41 @@
 "9116437": {
 "filed": "2026-12-10",
 "member": "Rohit Khanna",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116446": {
+"filed": "2026-12-14",
+"member": "Diana Harshbarger",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116447": {
+"filed": "2026-12-14",
+"member": "Diana Harshbarger",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116448": {
+"filed": "2026-12-14",
+"member": "Diana Harshbarger",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116449": {
+"filed": "2026-12-14",
+"member": "Nicole Malliotakis",
+"status": "unreadable",
+"trades": 0,
+"year": "2026"
+},
+"9116452": {
+"filed": "2026-12-16",
+"member": "David Kustoff",
 "status": "unreadable",
 "trades": 0,
 "year": "2026"
