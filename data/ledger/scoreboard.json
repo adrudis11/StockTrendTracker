@@ -1,6 +1,6 @@
 {
- "matured": 1393,
- "open": 261,
+ "matured": 1394,
+ "open": 260,
  "rows": [
   {
    "strategy": "congress",
@@ -56,11 +56,11 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 112,
-   "hit_rate": 0.652,
-   "mean_excess": 0.02657,
-   "median_excess": 0.01743,
-   "t_stat": 3.85
+   "n": 113,
+   "hit_rate": 0.655,
+   "mean_excess": 0.02658,
+   "median_excess": 0.01769,
+   "t_stat": 3.89
   },
   {
    "strategy": "insiders",
@@ -212,9 +212,9 @@
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 61,
+   "n": 62,
    "predicted": 0.621,
-   "observed": 0.623
+   "observed": 0.629
   },
   {
    "bucket": "(0.65, 0.7]",
@@ -229,6 +229,6 @@
    "observed": 1.0
   }
  ],
- "brier": 0.2426,
+ "brier": 0.2419,
  "enough_data": true
 }

@@ -8294,6 +8294,13 @@
 "trades": 1,
 "year": "2026"
 },
+"20035402": {
+"filed": "2026-12-22",
+"member": "Lucia Kay Ms McBath",
+"status": "parsed",
+"trades": 2925,
+"year": "2026"
+},
 "20035403": {
 "filed": "2026-09-08",
 "member": "Mike Kelly",
@@ -9057,6 +9064,13 @@
 "trades": 0,
 "year": "2026"
 },
+"20037998": {
+"filed": "2026-12-22",
+"member": "Byron Donalds",
+"status": "parsed",
+"trades": 2,
+"year": "2026"
+},
 "20038013": {
 "filed": "2026-12-17",
 "member": "Steve Cohen",
@@ -9111,6 +9125,13 @@
 "member": "William R. Timmons",
 "status": "parsed",
 "trades": 1,
+"year": "2026"
+},
+"20038076": {
+"filed": "2026-12-22",
+"member": "Kevin Hern",
+"status": "parsed",
+"trades": 45,
 "year": "2026"
 },
 "8220118": {
