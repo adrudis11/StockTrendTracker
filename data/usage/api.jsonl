@@ -19,3 +19,5 @@
 {"date": "2026-12-19", "at": "2026-12-19T05:07:10+00:00", "purpose": "review", "model": "claude-opus-5-5", "input": 33121, "cache_write": 1707, "cache_read": 0, "output": 11958, "cost_usd": 0.3802}
 {"date": "2026-12-19", "at": "2026-12-19T05:09:41+00:00", "purpose": "analysis", "model": "claude-opus-5-5", "input": 52406, "cache_write": 27534, "cache_read": 0, "output": 16626, "cost_usd": 0.6798}
 {"date": "2026-12-19", "at": "2026-12-19T05:10:14+00:00", "purpose": "analysis", "model": "claude-opus-5-5", "input": 69090, "cache_write": 0, "cache_read": 27534, "output": 5028, "cost_usd": 0.3824}
+{"date": "2026-12-26", "at": "2026-12-26T05:06:10+00:00", "purpose": "review", "model": "claude-opus-5-5", "input": 30875, "cache_write": 1707, "cache_read": 0, "output": 8793, "cost_usd": 0.3079}
+{"date": "2026-12-26", "at": "2026-12-26T05:08:11+00:00", "purpose": "analysis", "model": "claude-opus-5-5", "input": 51129, "cache_write": 27534, "cache_read": 0, "output": 13601, "cost_usd": 0.6142}

@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-26",
+  "market_view": "US equities rebounded this week: the S&P 500 rose 3.3% and the VIX fell 27% to 14.8. Semis lagged (SMH -3.9%), with chip-tool, EDA and memory names down 13-17% after Congress sent the MATCH chip-export bill to Trump, who says he will sign it despite warning of a trade war. Beijing threatens countermeasures, including broader rare-earth curbs, even as the six-month US-China truce extension was made official. Europe outperformed (DAX +6%, FTSE MIB +6.1%), and European defence is stretched at +19.5% in 20 days; on Christmas Day a suspected explosive-laden Russian cruise missile was downed over Finland. In the Gulf, attacks on tankers and US assets continue, but Trump ruled out immediate military action and US-Iran ceasefire odds rose to 92% through year-end. Brent was flat at about $91, TTF fell 8.5% on record LNG inflows, and a January Fed hike is priced at 88% with the 10-year at 5.03%.",
+  "events": [
+    {
+      "id": "2026-12-26-01",
+      "title": "Congress passes MATCH Act tightening AI chip exports to China; Trump says he will sign despite trade-war warning",
+      "category": "technology",
+      "regions": [
+        "US",
+        "CN",
+        "EU",
+        "KR",
+        "JP",
+        "NL"
+      ],
+      "summary": "The Senate unanimously, then the House, passed the MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act), which tightens AI chip exports to China and curbs presidential discretion. Trump told NBC he will sign it while warning it could cause a 'large-scale trade war'. The European Commission officially regretted the bill, China's commerce ministry and chip industry threatened countermeasures, US intelligence reportedly found Nvidia chips in Iranian drones, and US and Korean chip stocks fell.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.55,
+      "duration": "months",
+      "sources": [
+        "S002",
+        "S009",
+        "S019",
+        "S021",
+        "S027",
+        "S028",
+        "S035",
+        "S037",
+        "S052",
+        "S058",
+        "S059",
+        "S063",
+        "S068",
+        "S076",
+        "S084",
+        "S086",
+        "S089",
+        "S090",
+        "S108",
+        "S115",
+        "S126",
+        "S127",
+        "S152",
+        "S192",
+        "S200",
+        "S227",
+        "S228",
+        "S182",
+        "S111",
+        "S073"
+      ],
+      "impacts": [
+        {
+          "target": "theme:chip_export_controls",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "New fact versus the 12-05 and 12-12 calls: the bill has passed both chambers and Trump says he will sign -> statutory limits on China sales that the White House cannot waive -> pressure on Nvidia and the US tool makers. LRCX -13.6% and MU -14.9% this week, so much is priced and the size is small.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:ASML.AS",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "New fact since the 12-05 ASML +1 call: the Act pushes allies to align their tool controls, and the EU's official objection shows the pressure lands on Europe -> higher risk to ASML's large China sales of DUV and servicing -> ASML lags.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-02",
+      "title": "China weighs broader rare-earth export curbs in retaliation for US chip bill as trade truce is extended six months",
+      "category": "trade",
+      "regions": [
+        "CN",
+        "US"
+      ],
+      "summary": "Sources say China is weighing broader rare-earth export curbs, possibly a ban, in response to the US chip export bill, and its semiconductor industry called for 'forceful' countermeasures. The US and China formally extended their trade truce by six months.",
+      "certainty": "rumor",
+      "novelty": 0.8,
+      "severity": 0.45,
+      "duration": "months",
+      "sources": [
+        "S049",
+        "S229",
+        "S153",
+        "S182",
+        "S037",
+        "S086",
+        "S003",
+        "S016"
+      ],
+      "impacts": [
+        {
+          "target": "theme:critical_minerals",
+          "direction": 1,
+          "magnitude": 0.2,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "Beijing's most effective retaliation tool against the chip bill is rare earths -> the threat of curbs lifts Western rare-earth and battery-metal producers and weighs on automakers that depend on Chinese magnets. This rests on anonymous sources and the truce extension argues for restraint, so confidence is low.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-03",
+      "title": "Suspected explosive-laden Russian cruise missile shot down over Finland; Christmas truce ends with strikes on Kyiv",
+      "category": "defense",
+      "regions": [
+        "FI",
+        "RU",
+        "UA",
+        "RO",
+        "EU",
+        "NATO",
+        "GB",
+        "IT",
+        "RS"
+      ],
+      "summary": "Finland downed a suspected Russian cruise missile carrying explosives on Christmas Day, after shooting down a drone two days earlier. Von der Leyen, NATO and the UK condemned the airspace violation, and NATO said it will bolster defences. Russia struck Kyiv before and after a two-day Christmas ceasefire, and the Kremlin resisted extending it. The EU condemned Russian attacks on ships in Romanian waters, NATO sent anti-drone assets to Romania, US intelligence linked Russia to a Serbian defence-plant blast, and Italy's Ukraine package includes 12 Eurofighters.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.5,
+      "duration": "months",
+      "sources": [
+        "S005",
+        "S018",
+        "S066",
+        "S088",
+        "S129",
+        "S216",
+        "S233",
+        "S230",
+        "S034",
+        "S043",
+        "S164",
+        "S199",
+        "S023",
+        "S188",
+        "S113",
+        "S135",
+        "S186",
+        "S191",
+        "S051",
+        "S010",
+        "S012",
+        "S026",
+        "S062",
+        "S064",
+        "S065",
+        "S071",
+        "S078",
+        "S101",
+        "S114",
+        "S147",
+        "S206"
+      ],
+      "impacts": [
+        {
+          "target": "theme:defense_europe",
+          "direction": 1,
+          "magnitude": 0.2,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "New physical fact: an armed missile entered NATO airspace in Finland, and NATO says it will bolster defences -> more urgency on air and drone defence and eastern-flank procurement -> European defence gains. WDEF is already +19.5% in 20 days, so the size stays small. The news broke on a market holiday and is not yet priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-04",
+      "title": "Record LNG influx pushes European gas lower; US reportedly plans $45bn of LNG sales to Europe",
+      "category": "energy",
+      "regions": [
+        "EU",
+        "US",
+        "AU",
+        "TH"
+      ],
+      "summary": "European gas prices fell 5% in a day on a record LNG influx, and TTF is down 8.5% on the week and 27% in 20 days. The FT reports the US plans $45bn of LNG sales to Europe over 13 years. Woodside shipped first LNG from Scarborough and Venture Global signed a supply deal with Thailand's PTT.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.3,
+      "duration": "months",
+      "sources": [
+        "S122",
+        "S223",
+        "S015",
+        "S103",
+        "S118"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BAS.DE",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "New fact versus the 12-05 escalation call (BASF as a loser): TTF is -27% in 20 days on record LNG supply and new long-term US volumes -> lower gas feedstock and energy costs at Ludwigshafen -> margin relief for BASF. The stock's tracking of TTF isn't confirmed, so confidence is capped.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-05",
+      "title": "Netherlands bans sale of Meta smart glasses; India opens antitrust review of WhatsApp blocking rival AI agents",
+      "category": "regulation",
+      "regions": [
+        "NL",
+        "IN",
+        "US",
+        "EU"
+      ],
+      "summary": "A Dutch decision bans the sale of Meta's smart glasses on privacy grounds, and Meta will appeal. India's competition regulator is reviewing WhatsApp's blocking of rival AI agents.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S125",
+        "S138",
+        "S149"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EL.PA",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.38,
+          "horizon_days": 20,
+          "rationale": "EssilorLuxottica makes Meta's Ray-Ban smart glasses, a key growth story -> a Dutch privacy ban risks copycat moves by other EU regulators -> mild pressure on EL.PA. This is a second-order effect the coverage misses; the Dutch market is small, so the size is small.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:META",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "New facts since the 12-05 DSA relief call: a product ban in an EU state and an Indian antitrust review of WhatsApp's AI policy -> regulatory drag on Meta's hardware and AI-agent plans.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-06",
+      "title": "European Commission approves Czech state aid for two new Dukovany nuclear units",
+      "category": "industrial_policy",
+      "regions": [
+        "CZ",
+        "EU"
+      ],
+      "summary": "The European Commission approved Czech state aid to build and operate two new nuclear reactors at Dukovany.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.2,
+      "duration": "years",
+      "sources": [
+        "S137"
+      ],
+      "impacts": [
+        {
+          "target": "theme:nuclear_buildout",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "An official EU state-aid clearance sets a template for financing new reactors in Europe -> better policy visibility for the nuclear supply chain and uranium demand -> nuclear names gain modestly. The builder is not covered, so the effect is indirect.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-07",
+      "title": "DOJ says Bayer's seed patents do not shield it from antitrust claims",
+      "category": "regulation",
+      "regions": [
+        "US",
+        "DE"
+      ],
+      "summary": "The US Justice Department said Bayer's seed patents do not protect it from antitrust claims in pending litigation.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S180"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:BAYN.DE",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "The federal government siding against Bayer's patent defence -> the seed antitrust cases are more likely to proceed -> another legal overhang on top of glyphosate for Bayer's crop-science unit.",
+          "against_coverage": false
+        }
+      ]
+    }
+  ],
+  "trump_calls": [
+    {
+      "ticker": "BA",
+      "company": "Boeing",
+      "stance": "positive",
+      "explicit": false,
+      "said_on": "2026-12-24",
+      "quote": "Hails Air India for its Boeing purchase as the Mumbai-New York route gets new aircraft",
+      "sources": [
+        "S232"
+      ]
+    }
+  ]
+}
