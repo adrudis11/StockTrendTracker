@@ -9134,9 +9134,23 @@
 "trades": 45,
 "year": "2026"
 },
+"20038077": {
+"filed": "2026-12-28",
+"member": "Suzan K. DelBene",
+"status": "no_stock_trades",
+"trades": 0,
+"year": "2026"
+},
 "20038106": {
 "filed": "2026-12-23",
 "member": "Dwight Evans",
+"status": "parsed",
+"trades": 1,
+"year": "2026"
+},
+"20038113": {
+"filed": "2026-12-28",
+"member": "David J. Taylor",
 "status": "parsed",
 "trades": 1,
 "year": "2026"

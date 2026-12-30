@@ -1,6 +1,6 @@
 {
- "matured": 1447,
- "open": 269,
+ "matured": 1458,
+ "open": 258,
  "rows": [
   {
    "strategy": "congress",
@@ -46,21 +46,21 @@
    "strategy": "geo",
    "horizon": 20,
    "side": "avoid",
-   "n": 62,
-   "hit_rate": 0.532,
-   "mean_excess": 0.01676,
-   "median_excess": 0.0066,
-   "t_stat": 2.21
+   "n": 65,
+   "hit_rate": 0.523,
+   "mean_excess": 0.01562,
+   "median_excess": 0.00566,
+   "t_stat": 2.15
   },
   {
    "strategy": "geo",
    "horizon": 20,
    "side": "long",
-   "n": 117,
-   "hit_rate": 0.658,
-   "mean_excess": 0.02649,
-   "median_excess": 0.01769,
-   "t_stat": 3.99
+   "n": 122,
+   "hit_rate": 0.656,
+   "mean_excess": 0.02657,
+   "median_excess": 0.01743,
+   "t_stat": 4.03
   },
   {
    "strategy": "insiders",
@@ -116,11 +116,11 @@
    "strategy": "momentum",
    "horizon": 20,
    "side": "long",
-   "n": 129,
-   "hit_rate": 0.643,
-   "mean_excess": 0.02786,
-   "median_excess": 0.02536,
-   "t_stat": 3.75
+   "n": 130,
+   "hit_rate": 0.646,
+   "mean_excess": 0.02773,
+   "median_excess": 0.02415,
+   "t_stat": 3.76
   },
   {
    "strategy": "random",
@@ -156,11 +156,11 @@
    "strategy": "random",
    "horizon": 20,
    "side": "long",
-   "n": 128,
+   "n": 130,
    "hit_rate": 0.531,
-   "mean_excess": -0.00727,
+   "mean_excess": -0.00787,
    "median_excess": 0.00271,
-   "t_stat": -1.19
+   "t_stat": -1.3
   },
   {
    "strategy": "trump",
@@ -206,21 +206,21 @@
  "calibration": [
   {
    "bucket": "(0.55, 0.6]",
-   "n": 81,
+   "n": 82,
    "predicted": 0.581,
-   "observed": 0.654
+   "observed": 0.646
   },
   {
    "bucket": "(0.6, 0.65]",
-   "n": 65,
-   "predicted": 0.621,
-   "observed": 0.631
+   "n": 71,
+   "predicted": 0.622,
+   "observed": 0.634
   },
   {
    "bucket": "(0.65, 0.7]",
-   "n": 32,
-   "predicted": 0.674,
-   "observed": 0.469
+   "n": 33,
+   "predicted": 0.673,
+   "observed": 0.455
   },
   {
    "bucket": "(0.7, 0.75]",
@@ -229,6 +229,6 @@
    "observed": 1.0
   }
  ],
- "brier": 0.2408,
+ "brier": 0.2418,
  "enough_data": true
 }
