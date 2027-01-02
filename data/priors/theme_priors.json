@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-28T05:09:44.745764+00:00",
- "period": "2021-11-01 to 2026-11-27",
+ "generated_at": "2027-01-02T05:09:21.180751+00:00",
+ "period": "2021-12-06 to 2026-12-31",
  "method": "driver 5-day move > 2.0 sigma in the theme direction; members' sign-weighted excess return vs regional benchmark over the next horizon; usable with >= 8 non-overlapping shocks",
  "themes": {
   "defense_us": {
    "driver": "ITA",
    "5": {
-    "n": 14,
-    "mean_excess": -0.00271,
-    "hit_rate": 0.5,
-    "t_stat": -0.44,
+    "n": 16,
+    "mean_excess": 0.00094,
+    "hit_rate": 0.562,
+    "t_stat": 0.15,
     "usable": true
    },
    "20": {
@@ -23,17 +23,17 @@
   "defense_europe": {
    "driver": "WDEF.MI",
    "5": {
-    "n": 3,
-    "mean_excess": -0.00134,
-    "hit_rate": 0.333,
-    "t_stat": -0.04,
+    "n": 4,
+    "mean_excess": 0.01216,
+    "hit_rate": 0.5,
+    "t_stat": 0.43,
     "usable": false
    },
    "20": {
-    "n": 3,
-    "mean_excess": -0.04103,
-    "hit_rate": 0.333,
-    "t_stat": -0.99,
+    "n": 4,
+    "mean_excess": -0.00496,
+    "hit_rate": 0.5,
+    "t_stat": -0.11,
     "usable": false
    }
   },
@@ -41,16 +41,16 @@
    "driver": "BZ=F",
    "5": {
     "n": 13,
-    "mean_excess": 0.00068,
+    "mean_excess": 0.00106,
     "hit_rate": 0.615,
-    "t_stat": 0.09,
+    "t_stat": 0.13,
     "usable": true
    },
    "20": {
     "n": 9,
-    "mean_excess": -0.02243,
+    "mean_excess": -0.02123,
     "hit_rate": 0.333,
-    "t_stat": -0.79,
+    "t_stat": -0.74,
     "usable": true
    }
   },
@@ -58,16 +58,16 @@
    "driver": "TTF=F",
    "5": {
     "n": 8,
-    "mean_excess": 0.00925,
+    "mean_excess": 0.00805,
     "hit_rate": 0.75,
-    "t_stat": 1.62,
+    "t_stat": 1.41,
     "usable": true
    },
    "20": {
     "n": 5,
-    "mean_excess": 0.00754,
+    "mean_excess": 0.00571,
     "hit_rate": 0.8,
-    "t_stat": 0.53,
+    "t_stat": 0.45,
     "usable": false
    }
   },
@@ -81,27 +81,27 @@
     "usable": false
    },
    "20": {
-    "n": 5,
-    "mean_excess": -0.02298,
-    "hit_rate": 0.4,
-    "t_stat": -0.92,
+    "n": 6,
+    "mean_excess": -0.02245,
+    "hit_rate": 0.333,
+    "t_stat": -1.11,
     "usable": false
    }
   },
   "critical_minerals": {
    "driver": "REMX",
    "5": {
-    "n": 13,
-    "mean_excess": 0.005,
-    "hit_rate": 0.692,
-    "t_stat": 0.72,
+    "n": 12,
+    "mean_excess": 0.00401,
+    "hit_rate": 0.667,
+    "t_stat": 0.53,
     "usable": true
    },
    "20": {
-    "n": 11,
-    "mean_excess": 0.01074,
-    "hit_rate": 0.727,
-    "t_stat": 1.05,
+    "n": 10,
+    "mean_excess": 0.01072,
+    "hit_rate": 0.7,
+    "t_stat": 0.94,
     "usable": true
    }
   },
@@ -109,67 +109,67 @@
    "driver": "BZ=F",
    "5": {
     "n": 13,
-    "mean_excess": -0.00527,
+    "mean_excess": -0.00479,
     "hit_rate": 0.308,
-    "t_stat": -1.18,
+    "t_stat": -1.1,
     "usable": true
    },
    "20": {
     "n": 9,
-    "mean_excess": -0.02693,
+    "mean_excess": -0.02478,
     "hit_rate": 0.333,
-    "t_stat": -1.39,
+    "t_stat": -1.29,
     "usable": true
    }
   },
   "russia_ukraine_escalation": {
    "driver": "WDEF.MI",
    "5": {
-    "n": 3,
-    "mean_excess": -0.0132,
-    "hit_rate": 0.333,
-    "t_stat": -0.44,
+    "n": 4,
+    "mean_excess": -0.00381,
+    "hit_rate": 0.5,
+    "t_stat": -0.17,
     "usable": false
    },
    "20": {
-    "n": 3,
-    "mean_excess": -0.02615,
-    "hit_rate": 0.667,
-    "t_stat": -0.7,
+    "n": 4,
+    "mean_excess": -0.00695,
+    "hit_rate": 0.75,
+    "t_stat": -0.21,
     "usable": false
    }
   },
   "taiwan_strait_tension": {
    "driver": "EWT",
    "5": {
-    "n": 17,
-    "mean_excess": -0.00163,
-    "hit_rate": 0.412,
-    "t_stat": -0.26,
+    "n": 15,
+    "mean_excess": 0.00163,
+    "hit_rate": 0.467,
+    "t_stat": 0.25,
     "usable": true
    },
    "20": {
     "n": 11,
-    "mean_excess": -0.00594,
-    "hit_rate": 0.455,
-    "t_stat": -0.42,
+    "mean_excess": -0.00097,
+    "hit_rate": 0.545,
+    "t_stat": -0.06,
     "usable": true
    }
   },
   "us_infrastructure_spending": {
    "driver": "PAVE",
    "5": {
-    "n": 19,
-    "mean_excess": 0.00267,
-    "hit_rate": 0.526,
-    "t_stat": 0.42,
+    "n": 20,
+    "mean_excess": 0.00508,
+    "hit_rate": 0.55,
+    "t_stat": 0.79,
     "usable": true
    },
    "20": {
-    "n": 14,
-    "mean_excess": -0.00185,
-    "hit_rate": 0.5,
-    "t_stat": -0.14,
+    "n": 15,
+    "mean_excess": 0.00036,
+    "hit_rate": 0.533,
+    "t_stat": 0.03,
     "usable": true
    }
   },
@@ -177,16 +177,16 @@
    "driver": "ICLN",
    "5": {
     "n": 11,
-    "mean_excess": -0.00264,
+    "mean_excess": -0.00322,
     "hit_rate": 0.364,
-    "t_stat": -0.5,
+    "t_stat": -0.6,
     "usable": true
    },
    "20": {
     "n": 11,
-    "mean_excess": 0.0154,
+    "mean_excess": 0.01664,
     "hit_rate": 0.636,
-    "t_stat": 1.14,
+    "t_stat": 1.26,
     "usable": true
    }
   },
@@ -210,17 +210,17 @@
   "us_rates_up": {
    "driver": "^TNX",
    "5": {
-    "n": 6,
-    "mean_excess": 0.00191,
-    "hit_rate": 0.5,
-    "t_stat": 0.25,
+    "n": 7,
+    "mean_excess": -0.00136,
+    "hit_rate": 0.429,
+    "t_stat": -0.19,
     "usable": false
    },
    "20": {
-    "n": 5,
-    "mean_excess": -0.00096,
-    "hit_rate": 0.4,
-    "t_stat": -0.06,
+    "n": 6,
+    "mean_excess": -0.00697,
+    "hit_rate": 0.333,
+    "t_stat": -0.46,
     "usable": false
    }
   },
@@ -244,27 +244,27 @@
   "food_supply_shock": {
    "driver": "ZW=F",
    "5": {
-    "n": 12,
-    "mean_excess": 0.00091,
-    "hit_rate": 0.417,
-    "t_stat": 0.09,
+    "n": 11,
+    "mean_excess": 0.00216,
+    "hit_rate": 0.455,
+    "t_stat": 0.2,
     "usable": true
    },
    "20": {
-    "n": 11,
-    "mean_excess": -0.00677,
-    "hit_rate": 0.364,
-    "t_stat": -0.58,
+    "n": 10,
+    "mean_excess": -0.00458,
+    "hit_rate": 0.4,
+    "t_stat": -0.36,
     "usable": true
    }
   },
   "cyber_threat": {
    "driver": "CIBR",
    "5": {
-    "n": 16,
-    "mean_excess": 0.01026,
-    "hit_rate": 0.625,
-    "t_stat": 0.61,
+    "n": 18,
+    "mean_excess": 0.01104,
+    "hit_rate": 0.667,
+    "t_stat": 0.74,
     "usable": true
    },
    "20": {
@@ -285,27 +285,27 @@
     "usable": true
    },
    "20": {
-    "n": 5,
-    "mean_excess": 0.02398,
-    "hit_rate": 0.8,
-    "t_stat": 1.19,
+    "n": 6,
+    "mean_excess": 0.01098,
+    "hit_rate": 0.667,
+    "t_stat": 0.52,
     "usable": false
    }
   },
   "shipping_disruption": {
    "driver": "BOAT",
    "5": {
-    "n": 20,
-    "mean_excess": 0.00565,
-    "hit_rate": 0.6,
-    "t_stat": 1.28,
+    "n": 18,
+    "mean_excess": 0.00484,
+    "hit_rate": 0.556,
+    "t_stat": 1.16,
     "usable": true
    },
    "20": {
-    "n": 15,
-    "mean_excess": -0.00073,
-    "hit_rate": 0.533,
-    "t_stat": -0.07,
+    "n": 13,
+    "mean_excess": -0.00012,
+    "hit_rate": 0.538,
+    "t_stat": -0.01,
     "usable": true
    }
   }

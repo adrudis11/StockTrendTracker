@@ -1,0 +1,421 @@
+{
+  "date": "2027-01-02",
+  "market_view": "US equities slipped this week (S&P 500 -1.5%, Russell 2000 -2.6%, VIX +12.8% to 17.7) while Europe gained 2.2%, led by the DAX and defence. Brent jumped 3.8% on 31 December on reports Trump was weighing renewed Iran strikes. The US and Israel then relaunched strikes on Iran on 1 January, after the last close, so the move is not yet in prices; Iran leadership-change odds jumped 65 points to 74% for January. The US also struck Cuba, let the MATCH chip-export bill become law without Trump's signature, raised Canadian auto tariffs to 35% and put a 15% tariff on refined copper, which lifted COMEX copper 10%. Fed minutes leaned hawkish: a January hike is priced at 90% and the 10-year is at 5.2%.",
+  "events": [
+    {
+      "id": "2027-01-02-01",
+      "title": "US and Israel relaunch strikes on Iran, including on its leadership, as Hormuz tanker attacks continue",
+      "category": "conflict",
+      "regions": [
+        "US",
+        "IL",
+        "IR",
+        "SA",
+        "QA",
+        "LB",
+        "KR"
+      ],
+      "summary": "After days of reports that Trump was weighing new combat operations, which sent oil up more than 6% on 31 December, the US and Israel launched a joint missile, air and drone campaign against Iran on 1 January. It reportedly targeted the supreme leader, and Trump threatened to obliterate Iran's energy infrastructure if it attacks regional energy. Through the week more tankers hit mines or were struck in and near Hormuz, a Qatari gas carrier was hit, Petronet renewed force majeure on Qatari LNG, Iran rejected US terms for talks, and Israel killed Hezbollah's top military commander.",
+      "certainty": "confirmed",
+      "novelty": 0.6,
+      "severity": 0.6,
+      "duration": "weeks",
+      "sources": [
+        "S049",
+        "S044",
+        "S103",
+        "S116",
+        "S182",
+        "S066",
+        "S152",
+        "S186",
+        "S022",
+        "S070",
+        "S125",
+        "S072",
+        "S039",
+        "S122",
+        "S055",
+        "S064",
+        "S075",
+        "S052",
+        "S149",
+        "S063",
+        "S128",
+        "S011",
+        "S020",
+        "S041",
+        "S042",
+        "S045",
+        "S053",
+        "S067",
+        "S068",
+        "S069",
+        "S082",
+        "S102",
+        "S161",
+        "S076",
+        "S077",
+        "S226",
+        "S180",
+        "S096",
+        "S086",
+        "S110",
+        "S025"
+      ],
+      "impacts": [
+        {
+          "target": "theme:middle_east_escalation",
+          "direction": 1,
+          "magnitude": 0.25,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "New fact vs the 12-12/12-19 calls: open US-Israeli war on Iran resumed 1 Jan after the last close, with threats to Iranian energy and likely retaliation on Gulf energy -> oil premium rebuilds -> majors beat airlines and Israel (overrides the 12-12 EIS +1 call). Leadership-change odds of 74% could cut the war short and JETS has not tracked crude closely, so confidence is moderate.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-02",
+      "title": "Houthis lay drifting mines in the southern Red Sea and hit a tanker at Jizan",
+      "category": "conflict",
+      "regions": [
+        "YE",
+        "SA"
+      ],
+      "summary": "The Saudi-led coalition says the Houthis are deploying drifting naval mines indiscriminately at the southern Red Sea chokepoint. A tanker was hit at Jizan port as the Houthis renewed threats to Saudi Red Sea ports and claimed attacks on Saudi energy sites. Saudi strikes on a Yemeni port city reportedly killed dozens.",
+      "certainty": "confirmed",
+      "novelty": 0.7,
+      "severity": 0.4,
+      "duration": "weeks",
+      "sources": [
+        "S047",
+        "S166",
+        "S222",
+        "S056",
+        "S093"
+      ],
+      "impacts": [
+        {
+          "target": "theme:shipping_disruption",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "New fact since the 12-12 call: mines now threaten Bab el-Mandeb, the main bypass for Gulf exports via Saudi Red Sea ports, on top of Hormuz -> higher war-risk premia and rerouting -> shippers beat transport users. BOAT is -1.9% on the week, so this is not priced.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-03",
+      "title": "US launches military strikes on Cuba; Cuba severs ties and airlines halt flights",
+      "category": "conflict",
+      "regions": [
+        "US",
+        "CU",
+        "CN",
+        "EU",
+        "GB",
+        "FR"
+      ],
+      "summary": "Trump said the US struck a naval facility and military targets in Havana, warned he is 'not finished', and invoked a Cold War-era anti-communist law against ties to Cuba. Cuba cut relations with the US, major airlines halted Cuba flights, and LNG tankers diverted from the Florida Straits. The EU, the UN, China, France and the UK criticised the strikes, and Democrats are preparing war-powers resolutions and impeachment articles. Polymarket gives 59% that a US-Cuba ceasefire holds through January, and Trump impeachment odds by March rose 10 points to 35%.",
+      "certainty": "confirmed",
+      "novelty": 1.0,
+      "severity": 0.45,
+      "duration": "weeks",
+      "sources": [
+        "S017",
+        "S013",
+        "S029",
+        "S059",
+        "S060",
+        "S061",
+        "S065",
+        "S073",
+        "S074",
+        "S084",
+        "S123",
+        "S151",
+        "S164",
+        "S173",
+        "S229",
+        "S231",
+        "S058",
+        "S100",
+        "S136",
+        "S139",
+        "S189",
+        "S213",
+        "S083",
+        "S227",
+        "S129",
+        "S124",
+        "S154",
+        "S211",
+        "S142",
+        "S153",
+        "S014",
+        "S224",
+        "S206",
+        "S135",
+        "S162"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:CCL",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "Open hostilities 90 miles from Florida, a threat of more strikes and contested Florida Straits during the January-March wave-booking season -> caution on Caribbean itineraries from Miami -> Carnival, the largest Caribbean operator, lags. NCLH already fell 6.2% this week and oil shrugged off the strikes, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-04",
+      "title": "MATCH chip-export bill becomes law without Trump's signature; Trump calls Taiwan part of China and warns an invasion is 'inevitable'",
+      "category": "technology",
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "SG"
+      ],
+      "summary": "Trump reversed course and refused to sign the MATCH Act, calling it 'bad and dangerous', but allowed it to become law. He warned it could trigger a Chinese attack on Taiwan and even World War III, and in a Truth Social post referred to Taiwan as part of China, which Taipei rejected. China vowed retaliation. Separately, the Pentagon removed DRAM maker CXMT from its Chinese military company list (Federal Register), and Singapore formally charged Megaspeed over the diversion of Nvidia chips.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.45,
+      "duration": "months",
+      "sources": [
+        "S001",
+        "S004",
+        "S019",
+        "S030",
+        "S040",
+        "S071",
+        "S098",
+        "S201",
+        "S223",
+        "S109",
+        "S078",
+        "S050",
+        "S188",
+        "S085",
+        "S107",
+        "S196",
+        "S239",
+        "S021",
+        "S048"
+      ],
+      "impacts": [
+        {
+          "target": "theme:taiwan_strait_tension",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.38,
+          "horizon_days": 20,
+          "rationale": "New fact: a US president calls Taiwan part of China and an invasion inevitable, weakening perceived deterrence as China vows retaliation -> higher risk premium on Taiwan chip supply -> Taiwan and semis lag, US primes gain. Polymarket invasion odds fell 1 point to 8%, so the money disagrees and confidence is low. No new chip-controls call; the 12-26 call covers the bill.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-05",
+      "title": "Trump raises tariffs on Canadian cars and parts to 35% and signs law banning Chinese cars",
+      "category": "trade",
+      "regions": [
+        "US",
+        "CA",
+        "CN"
+      ],
+      "summary": "Trump raised tariffs on Canadian cars and auto parts to 35%, reigniting the trade war with Canada, and Prime Minister Carney is weighing retaliation. Trump also signed legislation banning Chinese cars from the US market.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.4,
+      "duration": "months",
+      "sources": [
+        "S037",
+        "S092",
+        "S007",
+        "S232",
+        "S012",
+        "S150"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:STLAM.MI",
+          "direction": -1,
+          "magnitude": 0.2,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "Higher tariffs on Canadian-built vehicles and parts -> Stellantis's Windsor and Brampton output and cross-border parts flows cost more, and Canadian retaliation is possible -> margin pressure on its key US business. The Chinese car ban adds little in a month, since Chinese brands were not on sale in the US.",
+          "against_coverage": false
+        },
+        {
+          "target": "ticker:GM",
+          "direction": -1,
+          "magnitude": 0.15,
+          "confidence": 0.45,
+          "horizon_days": 20,
+          "rationale": "GM builds pickups at Oshawa and sources parts across the border -> a 35% levy raises costs on its most profitable trucks -> GM lags. This matches the open critical-minerals call on GM.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-06",
+      "title": "US imposes 15% tariff on refined copper imports from 1 January",
+      "category": "trade",
+      "regions": [
+        "US",
+        "CL",
+        "CA",
+        "PE"
+      ],
+      "summary": "Trump imposed a 15% tariff on imports of refined copper effective 1 January. COMEX copper jumped 10.1% on 31 December.",
+      "certainty": "confirmed",
+      "novelty": 0.8,
+      "severity": 0.35,
+      "duration": "months",
+      "sources": [
+        "S024"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:FCX",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.35,
+          "horizon_days": 20,
+          "rationale": "A tariff lifts the US copper price over the global benchmark -> Freeport, the largest US copper producer, captures the premium on domestic output. FCX is already +10.8% on the week, so most of this is priced and confidence is capped at 0.35.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-07",
+      "title": "Fed minutes show strong lean to more hikes; Trump calls the Fed America's 'most dangerous enemy'",
+      "category": "central_bank",
+      "regions": [
+        "US"
+      ],
+      "summary": "Minutes of the Fed's December meeting showed a strong lean toward more rate hikes and heightened inflation concern. Trump called the Federal Reserve the 'biggest and most dangerous enemy' of the US and demanded lower rates. Polymarket prices a 90% chance of a 25bp hike in January, and the 10-year yield rose to 5.2%.",
+      "certainty": "confirmed",
+      "novelty": 0.5,
+      "severity": 0.35,
+      "duration": "weeks",
+      "sources": [
+        "S032",
+        "S111",
+        "S088",
+        "S197",
+        "S006",
+        "S127",
+        "S195"
+      ],
+      "impacts": [
+        {
+          "target": "theme:us_rates_up",
+          "direction": 1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "New official document since the 12-12 call: the minutes confirm a hiking bias, and the 10-year rose 3.4% on the week to 5.2% -> higher short and long rates -> banks beat REITs and homebuilders. The January hike is 90% priced, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-08",
+      "title": "China to subsidise new EVs and pickups to boost car sales",
+      "category": "industrial_policy",
+      "regions": [
+        "CN"
+      ],
+      "summary": "China will subsidise purchases of new electric vehicles and pickups to support car sales, and its new rules limiting food-delivery platform subsidies took effect.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S234",
+        "S233",
+        "S235"
+      ],
+      "impacts": [
+        {
+          "target": "theme:china_stimulus",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "New consumer subsidies for vehicles -> support for Chinese consumption and metals demand -> China ETFs and copper miners gain. FXI is only +2% in 20 days, so this is not priced; the scheme is modest, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-09",
+      "title": "Turkey says it removed S-400 systems and demands the US lift sanctions",
+      "category": "sanctions",
+      "regions": [
+        "TR",
+        "US",
+        "RU"
+      ],
+      "summary": "Turkey said the US must lift sanctions and restrictions as soon as possible after it removed its Russian S-400 air-defence systems.",
+      "certainty": "reported",
+      "novelty": 0.8,
+      "severity": 0.25,
+      "duration": "months",
+      "sources": [
+        "S141",
+        "S169",
+        "S193"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:TUR",
+          "direction": 1,
+          "magnitude": 0.15,
+          "confidence": 0.42,
+          "horizon_days": 20,
+          "rationale": "Removal of the S-400s takes away the legal basis of the CAATSA sanctions -> a path to lifting them and to defence-industry normalisation -> a lower risk premium for Turkish assets. The US has not yet acted, so confidence is modest.",
+          "against_coverage": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-10",
+      "title": "South Africa loses access to US AGOA trade preferences",
+      "category": "trade",
+      "regions": [
+        "ZA",
+        "RW",
+        "US"
+      ],
+      "summary": "South Africa and Rwanda are bracing for the loss of duty-free access to the US under the African Growth and Opportunity Act.",
+      "certainty": "reported",
+      "novelty": 0.7,
+      "severity": 0.2,
+      "duration": "months",
+      "sources": [
+        "S145"
+      ],
+      "impacts": [
+        {
+          "target": "ticker:EZA",
+          "direction": -1,
+          "magnitude": 0.1,
+          "confidence": 0.4,
+          "horizon_days": 20,
+          "rationale": "The end of duty-free access -> US tariffs on South African vehicle, agricultural and metal exports -> a weaker export outlook for South African equities. South Africa's US exports are a modest share of GDP, so the size is small.",
+          "against_coverage": false
+        }
+      ]
+    }
+  ],
+  "trump_calls": []
+}

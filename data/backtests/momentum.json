@@ -1,39 +1,39 @@
 {
  "5": {
   "horizon": 5,
-  "start": "2021-11-01",
-  "end": "2026-11-27",
+  "start": "2021-12-06",
+  "end": "2026-12-31",
   "long": {
-   "periods": 263,
-   "mean_excess": 0.00259,
-   "t_stat": 1.34,
-   "hit_rate": 0.489,
-   "share_of_periods_beating_benchmark": 0.51
+   "periods": 262,
+   "mean_excess": 0.00265,
+   "t_stat": 1.36,
+   "hit_rate": 0.49,
+   "share_of_periods_beating_benchmark": 0.511
   },
   "avoid": {
-   "periods": 263,
-   "mean_excess": -0.00434,
-   "t_stat": -1.87,
-   "hit_rate": 0.484
+   "periods": 262,
+   "mean_excess": -0.00566,
+   "t_stat": -2.4,
+   "hit_rate": 0.479
   },
   "caveats": "current index members only (survivorship bias); close-to-close; no costs"
  },
  "20": {
   "horizon": 20,
-  "start": "2021-11-01",
-  "end": "2026-11-27",
+  "start": "2021-12-06",
+  "end": "2026-12-31",
   "long": {
-   "periods": 65,
-   "mean_excess": 0.02507,
-   "t_stat": 2.09,
-   "hit_rate": 0.514,
-   "share_of_periods_beating_benchmark": 0.554
+   "periods": 64,
+   "mean_excess": 0.01795,
+   "t_stat": 1.72,
+   "hit_rate": 0.533,
+   "share_of_periods_beating_benchmark": 0.578
   },
   "avoid": {
-   "periods": 65,
-   "mean_excess": -0.00763,
-   "t_stat": -0.73,
-   "hit_rate": 0.542
+   "periods": 64,
+   "mean_excess": -0.00216,
+   "t_stat": -0.19,
+   "hit_rate": 0.534
   },
   "caveats": "current index members only (survivorship bias); close-to-close; no costs"
  }
